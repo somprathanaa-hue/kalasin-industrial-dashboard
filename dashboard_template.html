@@ -1,0 +1,2979 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สถิติอุตสาหกรรม พ.ศ.2560-2568 จังหวัดกาฬสินธุ์</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0B0F14;
+      --card: #131A22;
+      --card-elev: #17202A;
+      --border: #1F2A36;
+      --text: #E2E8F0;
+      --muted: #94A3B8;
+      --dim: #64748B;
+      --neon: #38BDF8;
+      --neon-soft: rgba(56, 189, 248, 0.14);
+      --emerald: #34D399;
+      --emerald-soft: rgba(52, 211, 153, 0.14);
+      --slate: #64748B;
+      --slate-soft: rgba(100, 116, 139, 0.16);
+      --amber: #FBBF24;
+      --amber-soft: rgba(251, 191, 36, 0.14);
+      --rose: #FB7185;
+      --rose-soft: rgba(251, 113, 133, 0.14);
+      --radius: 16px;
+      --shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 0 20px 32px;
+      background: radial-gradient(1200px 600px at 15% -10%, rgba(56, 189, 248, 0.08), transparent 60%),
+                  radial-gradient(900px 500px at 90% 0%, rgba(52, 211, 153, 0.06), transparent 55%),
+                  var(--bg);
+      color: var(--text);
+      font-family: 'IBM Plex Sans Thai', 'Leelawadee UI', Tahoma, sans-serif;
+      font-size: 15px;
+      line-height: 1.48;
+      -webkit-font-smoothing: antialiased;
+    }
+    .num { font-variant-numeric: tabular-nums; }
+    .container { max-width: 1600px; margin: 0 auto; }
+
+    /* Error banner */
+    #assertion-banner {
+      display: none;
+      margin: 14px auto;
+      max-width: 1600px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: rgba(251, 113, 133, 0.18);
+      border: 1px solid var(--rose);
+      color: #FECDD3;
+      font-weight: 600;
+    }
+
+    /* Header (A) */
+    .header {
+      max-width: 1600px;
+      margin: 0 auto;
+      padding: 20px 0 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .header-brand {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      min-width: 0;
+      flex: 1 1 auto;
+    }
+    .header-logo-wrap {
+      flex-shrink: 0;
+      background: rgba(248, 250, 252, 0.96);
+      padding: 7px 12px;
+      border-radius: 14px;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+    }
+    .header-logo {
+      height: 74px;
+      width: auto;
+      display: block;
+      object-fit: contain;
+    }
+    .header-left { min-width: 0; }
+    .header-left h1 {
+      margin: 0 0 6px;
+      font-size: clamp(28px, 2.5vw, 36px);
+      line-height: 1.22;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #F8FAFC;
+    }
+    .header-left .subtitle {
+      margin: 0 0 10px;
+      color: #CBD5E1;
+      font-size: clamp(16px, 1.3vw, 18.5px);
+      line-height: 1.4;
+    }
+    @media (max-width: 767px) {
+      .header-brand { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .header-logo { height: 58px; }
+    }
+    .header-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .pill-emerald {
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+    }
+    .pill-slate {
+      background: var(--slate-soft);
+      color: #CBD5E1;
+      border: 1px solid rgba(100, 116, 139, 0.35);
+    }
+    .pill-amber {
+      background: var(--amber-soft);
+      color: var(--amber);
+      border: 1px solid rgba(251, 191, 36, 0.4);
+      cursor: pointer;
+    }
+    .pill-amber:hover { background: rgba(251, 191, 36, 0.24); }
+    .pill-neon {
+      background: var(--neon-soft);
+      color: var(--neon);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+    }
+    .pill-rose {
+      background: rgba(244, 63, 94, 0.16);
+      color: #FB7185;
+      border: 1px solid rgba(251, 113, 133, 0.55);
+      box-shadow: 0 0 12px rgba(244, 63, 94, 0.28);
+    }
+
+    /* Language Toggle */
+    .lang-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .lang-label { color: var(--muted); font-size: 13px; font-weight: 500; }
+    .segmented {
+      display: inline-flex;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 3px;
+      gap: 3px;
+    }
+    .segmented button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .segmented button:hover { color: var(--text); }
+    .segmented button.active {
+      background: var(--neon);
+      color: #06131F;
+      box-shadow: 0 0 14px rgba(56, 189, 248, 0.45);
+    }
+
+    /* Filter Bar (B) */
+    .filter-bar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      max-width: 1600px;
+      margin: 0 auto 16px;
+      padding: 10px 14px;
+      border-radius: 16px;
+      background: rgba(19, 26, 34, 0.86);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+    .filter-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .filter-group label {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--neon);
+      text-shadow: 0 0 10px rgba(56, 189, 248, 0.32);
+      white-space: nowrap;
+    }
+    #era-toggle button {
+      font-size: 14px;
+      color: var(--neon);
+    }
+    #era-toggle button:hover {
+      background: rgba(56, 189, 248, 0.14);
+      color: #7DD3FC;
+    }
+    #era-toggle button.active {
+      background: var(--neon);
+      color: #06131F;
+      box-shadow: 0 0 14px rgba(56, 189, 248, 0.5);
+    }
+    #era-toggle button[data-era="pre_2562"],
+    #era-toggle button[data-era="post_2562"] {
+      color: var(--rose);
+      text-shadow: 0 0 10px rgba(244, 63, 94, 0.28);
+    }
+    #era-toggle button[data-era="pre_2562"]:hover,
+    #era-toggle button[data-era="post_2562"]:hover {
+      background: rgba(244, 63, 94, 0.16);
+      color: #FDA4AF;
+    }
+    #era-toggle button[data-era="pre_2562"].active,
+    #era-toggle button[data-era="post_2562"].active {
+      background: var(--rose);
+      color: #1F060D;
+      box-shadow: 0 0 14px rgba(244, 63, 94, 0.5);
+      text-shadow: none;
+    }
+    select, input[type="text"] {
+      background: #0D131A;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 6px 11px;
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+    select:focus, input[type="text"]:focus {
+      border-color: var(--neon);
+    }
+    select { max-width: 265px; }
+    .btn {
+      background: #1A2430;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 6px 13px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .btn:hover {
+      border-color: var(--neon);
+      color: var(--neon);
+    }
+    #btn-reset {
+      background: rgba(251, 191, 36, 0.16);
+      border: 1px solid rgba(251, 191, 36, 0.55);
+      color: var(--amber);
+      font-size: 14px;
+      font-weight: 700;
+      box-shadow: 0 0 12px rgba(251, 191, 36, 0.25);
+    }
+    #btn-reset:hover {
+      background: var(--amber);
+      color: #0B0F14;
+      border-color: var(--amber);
+      box-shadow: 0 0 16px rgba(251, 191, 36, 0.5);
+    }
+    .btn-neon {
+      background: rgba(56, 189, 248, 0.14);
+      border-color: rgba(56, 189, 248, 0.4);
+      color: var(--neon);
+    }
+    .btn-neon:hover {
+      background: var(--neon);
+      color: #06131F;
+    }
+
+    /* Bento Grid */
+    .bento {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 16px;
+      max-width: 1600px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px 18px;
+      transition: box-shadow 0.2s ease, border-color 0.2s ease;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+    .card:hover {
+      box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.35), var(--shadow);
+    }
+    .span-3 { grid-column: span 3; }
+    .span-4 { grid-column: span 4; }
+    .span-5 { grid-column: span 5; }
+    .span-6 { grid-column: span 6; }
+    .span-7 { grid-column: span 7; }
+    .span-8 { grid-column: span 8; }
+    .span-12 { grid-column: span 12; }
+
+    @media (max-width: 1279px) {
+      .bento { grid-template-columns: repeat(6, 1fr); }
+      .span-3 { grid-column: span 3; }
+      .span-4, .span-5, .span-6, .span-7, .span-8, .span-12 { grid-column: span 6; }
+    }
+    @media (max-width: 767px) {
+      .bento { grid-template-columns: 1fr; }
+      .span-3, .span-4, .span-5, .span-6, .span-7, .span-8, .span-12 { grid-column: span 1; }
+      body { padding: 0 12px 32px; }
+    }
+
+    /* Card Headers */
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .card-title {
+      margin: 0;
+      font-size: clamp(19px, 1.35vw, 22px);
+      line-height: 1.3;
+      font-weight: 700;
+      color: #F8FAFC;
+    }
+    .card-sub {
+      margin: 4px 0 0;
+      font-size: 16px;
+      font-weight: 600;
+      color: #CBD5E1;
+    }
+
+    /* KPI Cards */
+    .kpi-label {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .kpi-value-row {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin: 8px 0 6px;
+      flex-wrap: wrap;
+    }
+    .kpi-value {
+      font-size: 32px;
+      font-weight: 700;
+      color: #F8FAFC;
+      line-height: 1.1;
+    }
+    .kpi-unit {
+      font-size: 14px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .kpi-meta {
+      font-size: 13.5px;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin-top: auto;
+    }
+    .delta-pos { color: var(--emerald); font-weight: 600; }
+    .delta-neg { color: var(--rose); font-weight: 600; }
+    .delta-zero { color: var(--muted); font-weight: 600; }
+    .kpi-warn-line {
+      color: var(--amber);
+      font-size: 13px;
+      display: block;
+      line-height: 1.4;
+      text-decoration: none;
+    }
+    .kpi-warn-line:hover { text-decoration: underline; }
+    .top3-list {
+      list-style: none;
+      padding: 0;
+      margin: 2px 0 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .top3-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      color: #CBD5E1;
+    }
+    .top3-name {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    /* Charts */
+    .chart-box { width: 100%; position: relative; }
+    #chart-d { height: 390px; }
+    #chart-f { height: 560px; }
+    #chart-g { height: 560px; }
+    #chart-h { height: 400px; }
+    #chart-i { height: 450px; }
+    #chart-j { height: 500px; }
+    #chart-k { height: 500px; }
+    #chart-l { height: 500px; }
+
+    .chart-empty {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 30px 20px;
+      border-radius: 12px;
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px dashed var(--border);
+      color: var(--muted);
+      font-size: 15px;
+      min-height: 220px;
+      flex: 1;
+    }
+    .chart-strip {
+      margin-top: 8px;
+      padding: 7px 12px;
+      border-radius: 10px;
+      background: var(--amber-soft);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      color: #FDE68A;
+      font-size: 13.5px;
+      display: none;
+    }
+    .chart-footnote {
+      margin-top: 6px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .notes-drawer {
+      margin-bottom: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: #0D131A;
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+      max-height: 220px;
+      overflow-y: auto;
+    }
+    .notes-drawer-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid rgba(251, 191, 36, 0.2);
+    }
+    .notes-drawer-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--amber);
+    }
+    .notes-close-btn {
+      background: transparent;
+      border: 1px solid rgba(251, 191, 36, 0.4);
+      color: var(--amber);
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .notes-close-btn:hover {
+      background: var(--amber);
+      color: #0B0F14;
+    }
+    .notes-drawer-list {
+      margin: 0;
+      padding-left: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 12.5px;
+      line-height: 1.45;
+      color: #CBD5E1;
+    }
+    .notes-drawer-list strong {
+      color: #F8FAFC;
+    }
+
+    /* Legal Card (E) */
+    .card-legal {
+      border: 1px solid rgba(251, 113, 133, 0.65);
+      box-shadow: 0 0 26px rgba(244, 63, 94, 0.18), var(--shadow);
+      background: linear-gradient(160deg, rgba(244, 63, 94, 0.10), rgba(19, 26, 34, 0.98) 46%);
+    }
+    .card-legal:hover {
+      box-shadow: 0 0 0 1px rgba(251, 113, 133, 0.8), 0 0 32px rgba(244, 63, 94, 0.26), var(--shadow);
+    }
+    .legal-blocks {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 13.8px;
+      line-height: 1.45;
+      flex: 1;
+    }
+    .legal-block {
+      padding: 8px 11px;
+      border-radius: 10px;
+      background: rgba(11, 15, 20, 0.55);
+      border-left: 3px solid var(--slate);
+    }
+    .legal-block.is-new { border-left-color: var(--neon); }
+    .legal-block.is-sec { border-left-color: var(--rose); }
+    .legal-impact {
+      padding: 8px 11px;
+      border-radius: 10px;
+      background: rgba(244, 63, 94, 0.13);
+      border: 1px solid rgba(251, 113, 133, 0.42);
+      color: #FFE4E6;
+      font-size: 13.6px;
+      line-height: 1.45;
+    }
+    .legal-disclaimer {
+      margin-top: auto;
+      padding-top: 6px;
+      font-size: 13px;
+      font-style: italic;
+      color: var(--amber);
+    }
+
+    /* Data Table (M) */
+    .table-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .table-controls-left, .table-controls-right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      max-height: 520px;
+      overflow-y: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    thead th {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      background: #0F172A;
+      color: #CBD5E1;
+      font-weight: 600;
+      text-align: left;
+      padding: 9px 11px;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+      cursor: pointer;
+      user-select: none;
+    }
+    thead th:hover { color: var(--neon); }
+    thead th.num-col, tbody td.num-col { text-align: right; }
+    tbody td {
+      padding: 8px 11px;
+      border-bottom: 1px solid rgba(31, 42, 54, 0.65);
+      vertical-align: top;
+    }
+    tbody tr:hover { background: rgba(56, 189, 248, 0.06); }
+    .note-cell { min-width: 240px; max-width: 380px; color: var(--muted); font-size: 13.5px; }
+    .source-cell { white-space: nowrap; color: var(--dim); font-size: 13.5px; }
+    .sort-ind { margin-left: 4px; color: var(--neon); font-size: 12px; }
+
+    /* Caveats Box (N) */
+    .card-caveats {
+      scroll-margin-top: 84px;
+      border-left: 4px solid var(--amber);
+      background: linear-gradient(90deg, rgba(251, 191, 36, 0.06), var(--card) 24%);
+    }
+    .caveats-list {
+      margin: 4px 0 0;
+      padding-left: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(440px, 1fr));
+      gap: 7px 22px;
+      color: #CBD5E1;
+      font-size: 14px;
+      line-height: 1.45;
+    }
+    @media (max-width: 520px) {
+      .caveats-list { grid-template-columns: 1fr; }
+    }
+
+    /* Footer (O) */
+    .footer {
+      max-width: 1600px;
+      margin: 20px auto 0;
+      padding: 16px 4px 0;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 10px;
+      color: #CBD5E1;
+      font-size: 15.5px;
+      line-height: 1.65;
+    }
+    .footer-info {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .footer-info a {
+      color: var(--neon);
+      text-decoration: none;
+    }
+    .footer-info a:hover { text-decoration: underline; }
+    #numeric-check-toast {
+      display: none;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      font-weight: 600;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div id="assertion-banner"></div>
+
+  <!-- A. Header -->
+  <header class="header">
+    <div class="header-brand">
+      <div class="header-logo-wrap">
+        <img class="header-logo" src="%%NSO_LOGO_DATA_URI%%" alt="สำนักงานสถิติแห่งชาติ / National Statistical Office">
+      </div>
+      <div class="header-left">
+        <h1 data-i18n="dashboard.title"></h1>
+        <p class="subtitle" data-i18n="dashboard.subtitle"></p>
+        <div class="header-badges">
+          <span class="pill pill-emerald" data-i18n="dashboard.verified_badge"></span>
+          <span class="pill pill-slate" data-i18n="header.data_as_of"></span>
+        </div>
+      </div>
+    </div>
+    <div class="lang-wrap">
+      <span class="lang-label" data-i18n="lang.toggle_label"></span>
+      <div class="segmented" id="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="th">TH</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- B. Sticky Filter Bar -->
+  <nav class="filter-bar" aria-label="Filters">
+    <div class="filter-group">
+      <label data-i18n="filters.definition_era"></label>
+      <div class="segmented" id="era-toggle">
+        <button type="button" data-era="all" data-i18n="filters.era_all_short"></button>
+        <button type="button" data-era="pre_2562" data-i18n="filters.era_pre_short"></button>
+        <button type="button" data-era="post_2562" data-i18n="filters.era_post_short"></button>
+      </div>
+    </div>
+    <div class="filter-group">
+      <label for="filter-year" data-i18n="filters.year_single"></label>
+      <select id="filter-year"></select>
+    </div>
+    <div class="filter-group">
+      <label for="filter-cat" data-i18n="filters.category"></label>
+      <select id="filter-cat"></select>
+    </div>
+    <div class="filter-group">
+      <label for="filter-dist" data-i18n="filters.district"></label>
+      <select id="filter-dist"></select>
+    </div>
+    <button type="button" class="btn" id="btn-reset" data-i18n="filters.reset"></button>
+  </nav>
+
+  <!-- Main Bento Grid -->
+  <main class="bento">
+    <!-- C1: Total Establishments -->
+    <section class="card span-3" id="card-c1">
+      <div class="kpi-label">
+        <span data-i18n="kpi.total_establishments"></span>
+        <span id="c1-scope-badge" class="pill pill-emerald" style="display:none;"></span>
+        <a href="#caveats" id="c1-warn-badge" class="pill pill-amber" style="display:none;">⚠ <span data-i18n="caveats.badge"></span></a>
+      </div>
+      <div class="kpi-value-row">
+        <span class="kpi-value num" id="c1-value"></span>
+        <span class="kpi-unit" id="c1-unit" data-i18n="units.establishments"></span>
+      </div>
+      <div class="kpi-meta" id="c1-meta"></div>
+    </section>
+
+    <!-- C2: Total Capital -->
+    <section class="card span-3" id="card-c2">
+      <div class="kpi-label">
+        <span data-i18n="kpi.total_capital"></span>
+        <span id="c2-scope-badge" class="pill pill-emerald" style="display:none;"></span>
+        <a href="#caveats" id="c2-warn-badge" class="pill pill-amber" style="display:none;">⚠ <span data-i18n="caveats.badge"></span></a>
+      </div>
+      <div class="kpi-value-row">
+        <span class="kpi-value num" id="c2-value"></span>
+        <span class="kpi-unit" id="c2-unit" data-i18n="units.million_baht"></span>
+      </div>
+      <div class="kpi-meta" id="c2-meta"></div>
+    </section>
+
+    <!-- C3: Total Employees -->
+    <section class="card span-3" id="card-c3">
+      <div class="kpi-label">
+        <span data-i18n="kpi.total_employees"></span>
+        <span id="c3-scope-badge" class="pill pill-emerald" style="display:none;"></span>
+        <a href="#caveats" id="c3-warn-badge" class="pill pill-amber" style="display:none;">⚠ <span data-i18n="caveats.badge"></span></a>
+      </div>
+      <div class="kpi-value-row">
+        <span class="kpi-value num" id="c3-value"></span>
+        <span class="kpi-unit" id="c3-unit" data-i18n="units.persons"></span>
+      </div>
+      <div class="kpi-meta" id="c3-meta"></div>
+    </section>
+
+    <!-- C4: Top-3 Industry Share -->
+    <section class="card span-3" id="card-c4">
+      <div class="kpi-label">
+        <span data-i18n="kpi.top3_share"></span>
+        <span id="c4-scope-badge" class="pill pill-slate" style="display:none;" data-i18n="kpi.provincial_scope"></span>
+      </div>
+      <div class="kpi-value-row">
+        <span class="kpi-value num" id="c4-value"></span>
+      </div>
+      <div class="kpi-meta" id="c4-meta"></div>
+    </section>
+
+    <!-- D: Annual Trend Chart (8 cols) -->
+    <section class="card span-8" id="card-d">
+      <div class="card-head">
+        <div>
+          <h2 class="card-title" id="d-title"></h2>
+          <p class="card-sub" data-i18n="charts.trend_subtitle"></p>
+        </div>
+        <a href="#caveats" id="d-warn-badge" class="pill pill-amber" style="display:none;">⚠ <span data-i18n="caveats.badge"></span></a>
+      </div>
+      <div class="chart-box" id="chart-d"></div>
+      <div class="chart-strip" id="d-strip"></div>
+    </section>
+
+    <!-- E: Legal Card (4 cols) -->
+    <aside class="card card-legal span-4" id="card-e">
+      <div class="card-head">
+        <div>
+          <span class="pill pill-rose" style="margin-bottom:8px;" data-i18n="legal.badge"></span>
+          <h2 class="card-title" data-i18n="legal.title"></h2>
+        </div>
+      </div>
+      <div class="legal-blocks">
+        <div class="legal-block" data-i18n="legal.old_rule"></div>
+        <div class="legal-block is-new" data-i18n="legal.new_rule"></div>
+        <div class="legal-block is-sec" data-i18n="legal.section_4_1"></div>
+        <div class="legal-impact" data-i18n="legal.impact"></div>
+        <div class="legal-disclaimer" data-i18n="legal.disclaimer"></div>
+      </div>
+    </aside>
+
+    <!-- F: Category Ranking (6 cols) -->
+    <section class="card span-6" id="card-f">
+      <div class="card-head">
+        <div>
+          <h2 class="card-title" data-i18n="charts.category_bar_title"></h2>
+          <p class="card-sub" id="f-sub"></p>
+        </div>
+      </div>
+      <div class="chart-box" id="chart-f"></div>
+      <div class="chart-footnote" id="f-footnote"></div>
+    </section>
+
+    <!-- G: YoY % by Category (6 cols) -->
+    <section class="card span-6" id="card-g">
+      <div class="card-head">
+        <div>
+          <h2 class="card-title" data-i18n="charts.yoy_title"></h2>
+          <p class="card-sub" id="g-sub"></p>
+        </div>
+        <a href="#caveats" id="g-warn-badge" class="pill pill-amber" style="display:none;">⚠ <span data-i18n="caveats.badge"></span></a>
+      </div>
+      <div class="chart-strip" id="g-strip" style="margin-top:0; margin-bottom:10px;"></div>
+      <div class="chart-box" id="chart-g"></div>
+      <div class="chart-empty" id="g-empty" data-i18n="charts.yoy_not_available"></div>
+      <div class="chart-footnote" id="g-footnote"></div>
+    </section>
+
+    <!-- H: Treemap (5 cols) -->
+    <section class="card span-5" id="card-h">
+      <div class="card-head">
+        <div>
+          <h2 class="card-title" data-i18n="charts.share_title"></h2>
+          <p class="card-sub" id="h-sub"></p>
+        </div>
+      </div>
+      <div class="chart-box" id="chart-h"></div>
+    </section>
+
+    <!-- I: Heatmap District x Year (7 cols) -->
+    <section class="card span-7" id="card-i">
+      <div class="card-head">
+        <div>
+          <h2 class="card-title" data-i18n="charts.heatmap_title"></h2>
+          <p class="card-sub" data-i18n="charts.heatmap_note"></p>
+        </div>
+      </div>
+      <div class="chart-box" id="chart-i"></div>
+    </section>
+
+    <!-- J: District Ranking (6 cols) -->
+    <section class="card span-6" id="card-j">
+      <div class="card-head">
+        <div>
+          <h2 class="card-title" data-i18n="charts.district_rank_title"></h2>
+          <p class="card-sub" id="j-sub"></p>
+        </div>
+      </div>
+      <div class="chart-box" id="chart-j"></div>
+      <div class="chart-empty" id="j-empty" data-i18n="charts.no_district_year"></div>
+    </section>
+
+    <!-- K: Capital per Establishment (3 cols) -->
+    <section class="card span-3" id="card-k">
+      <div class="card-head">
+        <div>
+          <h2 class="card-title" data-i18n="charts.capital_per_est_title"></h2>
+          <p class="card-sub" id="k-sub"></p>
+        </div>
+        <a href="#caveats" id="k-warn-badge" class="pill pill-amber" style="display:none;">⚠</a>
+      </div>
+      <div class="chart-box" id="chart-k"></div>
+      <div class="chart-empty" id="k-empty" data-i18n="charts.no_district_year"></div>
+    </section>
+
+    <!-- L: Employees per Establishment (3 cols) -->
+    <section class="card span-3" id="card-l">
+      <div class="card-head">
+        <div>
+          <h2 class="card-title" data-i18n="charts.employees_per_est_title"></h2>
+          <p class="card-sub" id="l-sub"></p>
+        </div>
+        <a href="#caveats" id="l-notes-btn" class="pill pill-amber" style="display:none; flex-shrink:0;">⚠ <span data-i18n="charts.notes_btn"></span></a>
+      </div>
+      <div class="chart-box" id="chart-l"></div>
+      <div class="chart-empty" id="l-empty" data-i18n="charts.no_district_year"></div>
+    </section>
+
+    <!-- M: Data Table (12 cols) -->
+    <section class="card span-12" id="card-m">
+      <div class="card-head">
+        <div>
+          <h2 class="card-title" data-i18n="table.title"></h2>
+          <p class="card-sub" id="m-rows-count"></p>
+        </div>
+      </div>
+      <div class="table-controls">
+        <div class="table-controls-left">
+          <div class="segmented" id="table-tab-toggle">
+            <button type="button" data-tab="category" data-i18n="table.tab_category"></button>
+            <button type="button" data-tab="district" data-i18n="table.tab_district"></button>
+          </div>
+          <div class="segmented" id="table-scope-toggle">
+            <button type="button" data-scope="selected" data-i18n="table.scope_selected"></button>
+            <button type="button" data-scope="all" data-i18n="table.scope_all"></button>
+          </div>
+        </div>
+        <div class="table-controls-right">
+          <input type="text" id="table-search" autocomplete="off">
+          <button type="button" class="btn btn-neon" id="btn-export" data-i18n="table.export"></button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table id="data-table">
+          <thead id="table-head"></thead>
+          <tbody id="table-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- N: Caveats Box (12 cols) -->
+    <section class="card card-caveats span-12" id="caveats">
+      <div class="card-head">
+        <div>
+          <h2 class="card-title" data-i18n="caveats.title"></h2>
+        </div>
+        <span class="pill pill-amber">⚠ <span data-i18n="caveats.badge"></span></span>
+      </div>
+      <ol class="caveats-list" id="caveats-list"></ol>
+    </section>
+  </main>
+
+  <!-- O. Footer -->
+  <footer class="footer">
+    <div class="footer-info">
+      <div id="footer-source"></div>
+      <div id="footer-org"></div>
+      <div id="footer-address" data-i18n="footer.address_line"></div>
+    </div>
+    <div id="numeric-check-toast" data-i18n="misc.numeric_check_ok"></div>
+  </footer>
+
+  <!-- Embedded Verified Data & Dictionaries -->
+  <script type="text/csv" id="csv-category">%%CATEGORY_CSV%%</script>
+  <script type="text/csv" id="csv-district">%%DISTRICT_CSV%%</script>
+  <script type="application/json" id="i18n-base">%%I18N_BASE%%</script>
+  <script type="application/json" id="i18n-ext">%%I18N_EXT%%</script>
+  <script>%%ECHARTS_JS%%</script>
+
+  <script>
+  (function () {
+    'use strict';
+
+    var BUILD_INFO = '%%BUILD_INFO%%';
+
+    var EXPECTED_TOTALS = {
+      2558: 540, 2559: 576, 2560: 584, 2561: 602,
+      2562: 362, 2563: 371, 2564: 394, 2565: 400,
+      2566: 406, 2567: 412, 2568: 422
+    };
+
+    var REPORTED_DISTRICT_TOTALS = {
+      2560: { est: 584, cap: 20249.56, emp: 7433, male: 5735, female: 1698 },
+      2561: { est: 602, cap: 20226.25, emp: 7590, male: 5884, female: 1706 },
+      2562: { est: 362, cap: 19588.4,  emp: 6506, male: 4963, female: 1543 },
+      2563: { est: 371, cap: 20095.6,  emp: 6664, male: null, female: null },
+      2564: { est: 394, cap: 20766,    emp: 6880, male: null, female: null },
+      2565: { est: 400, cap: 23182,    emp: 7625, male: 5735, female: 1890 },
+      2566: { est: 406, cap: 23961.94, emp: 7797, male: 5850, female: 1947 },
+      2567: { est: 412, cap: 25453.71, emp: 8061, male: 6056, female: 2005 },
+      2568: { est: 422, cap: 27450.78, emp: 8447, male: 6191, female: 2154 }
+    };
+
+    var CAVEAT_LIST_SPECS = [
+      { src: 'ext',  key: 'caveats.reconciled_district_basis' },
+      { src: 'ext',  key: 'caveats.unit_2562_2565' },
+      { src: 'ext',  key: 'caveats.category_mapping' },
+      { src: 'base', key: 'guides.definition_pre_2562' },
+      { src: 'base', key: 'guides.definition_post_2562' },
+      { src: 'base', key: 'guides.yoy_formula' },
+      { src: 'base', key: 'guides.numeric_invariance' },
+      { src: 'ext',  key: 'caveats.no_forecast' }
+    ];
+
+    var AMBER_DECAL = {
+      symbol: 'none',
+      dashArrayX: [1, 0],
+      dashArrayY: [3, 5],
+      rotation: -Math.PI / 4,
+      color: 'rgba(251, 191, 36, 0.55)'
+    };
+
+    var TREEMAP_PALETTE = [
+      '#38BDF8', '#0EA5E9', '#34D399', '#10B981', '#22D3EE',
+      '#06B6D4', '#60A5FA', '#2DD4BF', '#3B82F6', '#059669',
+      '#0284C7', '#14B8A6', '#7DD3FC', '#6EE7B7', '#93C5FD'
+    ];
+
+    // Parse RFC4180 CSV
+    function parseCSV(text) {
+      var clean = text.replace(/^\uFEFF/, '');
+      var rows = [];
+      var row = [];
+      var field = '';
+      var inQuotes = false;
+      var i = 0;
+      var len = clean.length;
+      while (i < len) {
+        var ch = clean.charAt(i);
+        if (inQuotes) {
+          if (ch === '"') {
+            if (i + 1 < len && clean.charAt(i + 1) === '"') {
+              field += '"';
+              i += 2;
+            } else {
+              inQuotes = false;
+              i += 1;
+            }
+          } else {
+            field += ch;
+            i += 1;
+          }
+        } else {
+          if (ch === '"') {
+            inQuotes = true;
+            i += 1;
+          } else if (ch === ',') {
+            row.push(field);
+            field = '';
+            i += 1;
+          } else if (ch === '\r') {
+            if (i + 1 < len && clean.charAt(i + 1) === '\n') {
+              i += 2;
+            } else {
+              i += 1;
+            }
+            row.push(field);
+            rows.push(row);
+            row = [];
+            field = '';
+          } else if (ch === '\n') {
+            row.push(field);
+            rows.push(row);
+            row = [];
+            field = '';
+            i += 1;
+          } else {
+            field += ch;
+            i += 1;
+          }
+        }
+      }
+      if (field.length > 0 || row.length > 0) {
+        row.push(field);
+        rows.push(row);
+      }
+      if (!rows.length) return { headers: [], objects: [] };
+      var headers = rows[0];
+      var objects = [];
+      for (var r = 1; r < rows.length; r++) {
+        var cols = rows[r];
+        if (cols.length === 1 && cols[0] === '') continue;
+        var obj = {};
+        var raw = {};
+        for (var c = 0; c < headers.length; c++) {
+          var h = headers[c];
+          var val = c < cols.length ? cols[c] : '';
+          raw[h] = val;
+          obj[h] = val;
+        }
+        obj.__raw = raw;
+        objects.push(obj);
+      }
+      return { headers: headers, objects: objects };
+    }
+
+    function toNum(v) {
+      if (v === '' || v === null || v === undefined) return null;
+      var n = Number(v);
+      return isNaN(n) ? null : n;
+    }
+
+    function round2(n) {
+      return Math.round((n + Number.EPSILON) * 100) / 100;
+    }
+
+    function deepFreeze(obj) {
+      if (obj && typeof obj === 'object' && !Object.isFrozen(obj)) {
+        Object.freeze(obj);
+        Object.keys(obj).forEach(function (k) {
+          deepFreeze(obj[k]);
+        });
+      }
+      return obj;
+    }
+
+    // Load embedded JSON & CSV
+    var BASE = JSON.parse(document.getElementById('i18n-base').textContent);
+    var EXT = JSON.parse(document.getElementById('i18n-ext').textContent);
+    var parsedCat = parseCSV(document.getElementById('csv-category').textContent);
+    var parsedDist = parseCSV(document.getElementById('csv-district').textContent);
+
+    function buildStore() {
+      var years = [];
+      var yearSet = {};
+      var eraOf = {};
+      var catByYear = {};
+      var catMeta = {};
+      var catOrder = [];
+
+      parsedCat.objects.forEach(function (r) {
+        var y = toNum(r.year_be);
+        var ad = toNum(r.year_ad);
+        var est = toNum(r.establishments);
+        var prevEst = toNum(r.prev_year_establishments);
+        var yoyChange = toNum(r.yoy_change);
+        var yoyPct = toNum(r.yoy_pct);
+        var sharePct = toNum(r.share_pct);
+
+        if (!yearSet[y]) {
+          yearSet[y] = true;
+          years.push(y);
+          catByYear[y] = [];
+        }
+        eraOf[y] = r.definition_era;
+
+        if (!catMeta[r.category_id]) {
+          catMeta[r.category_id] = {
+            id: r.category_id,
+            th: r.category_th,
+            en: r.category_en
+          };
+          catOrder.push(r.category_id);
+        }
+
+        var rowObj = {
+          year_be: y,
+          year_ad: ad,
+          category_id: r.category_id,
+          category_th: r.category_th,
+          category_en: r.category_en,
+          establishments: est,
+          prev_year_establishments: prevEst,
+          yoy_change: yoyChange,
+          yoy_pct: yoyPct,
+          share_pct: sharePct,
+          definition_era: r.definition_era,
+          source_file: r.source_file,
+          note_th: r.note_th,
+          note_en: r.note_en,
+          __raw: r.__raw
+        };
+        catByYear[y].push(rowObj);
+      });
+
+      years.sort(function (a, b) { return a - b; });
+
+      // Districts (computed first so 18-district actual sums serve as primary provincial totals for 2560-2568)
+      var distYears = [];
+      var distYearSet = {};
+      var distByYear = {};
+      var distMeta = {};
+      var distOrder = [];
+      var distSums = {};
+      var allDistRows = [];
+
+      parsedDist.objects.forEach(function (r) {
+        var y = toNum(r.year_be);
+        var ad = toNum(r.year_ad);
+        var est = toNum(r.establishments);
+        var sharePct = toNum(r.share_pct);
+        var capM = toNum(r.capital_million_baht);
+        var capB = toNum(r.capital_baht);
+        var emp = toNum(r.employees_total);
+        var male = toNum(r.employees_male);
+        var female = toNum(r.employees_female);
+        var unsp = toNum(r.employees_unspecified);
+
+        if (!distYearSet[y]) {
+          distYearSet[y] = true;
+          distYears.push(y);
+          distByYear[y] = [];
+        }
+        if (!distMeta[r.district_id]) {
+          distMeta[r.district_id] = { id: r.district_id, th: r.district_th, en: r.district_en };
+          distOrder.push(r.district_id);
+        }
+
+        var rowObj = {
+          year_be: y,
+          year_ad: ad,
+          district_id: r.district_id,
+          district_th: r.district_th,
+          district_en: r.district_en,
+          establishments: est,
+          share_pct: sharePct,
+          capital_million_baht: capM,
+          capital_baht: capB,
+          employees_total: emp,
+          employees_male: male,
+          employees_female: female,
+          employees_unspecified: unsp,
+          capPerEst: (est && capM !== null) ? round2(capM / est) : null,
+          empPerEst: (est && emp !== null) ? round2(emp / est) : null,
+          definition_era: r.definition_era,
+          source_file: r.source_file,
+          note_th: r.note_th,
+          note_en: r.note_en,
+          __raw: r.__raw
+        };
+        distByYear[y].push(rowObj);
+        allDistRows.push(rowObj);
+      });
+
+      distYears.sort(function (a, b) { return a - b; });
+      var distRowMap = {};
+      distYears.forEach(function (y) {
+        var rows = distByYear[y];
+        distRowMap[y] = {};
+        var sEst = 0, sCap = 0, sEmp = 0, sMale = 0, sFemale = 0;
+        var hasGender = true;
+        rows.forEach(function (r) {
+          distRowMap[y][r.district_id] = r;
+          sEst += (r.establishments || 0);
+          sCap += (r.capital_million_baht || 0);
+          sEmp += (r.employees_total || 0);
+          if (r.employees_male === null || r.employees_female === null) {
+            hasGender = false;
+          } else {
+            sMale += r.employees_male;
+            sFemale += r.employees_female;
+          }
+        });
+        var capRounded = round2(sCap);
+        var isCompD = (y > 2560) && (eraOf[y] === eraOf[y - 1]) && !!distSums[y - 1];
+        var capYoY = isCompD ? round2(((capRounded - distSums[y - 1].cap) / distSums[y - 1].cap) * 100) : null;
+        var empYoY = isCompD ? round2(((sEmp - distSums[y - 1].emp) / distSums[y - 1].emp) * 100) : null;
+        distSums[y] = {
+          est: sEst,
+          cap: capRounded,
+          emp: sEmp,
+          male: hasGender ? sMale : null,
+          female: hasGender ? sFemale : null,
+          capYoY: capYoY,
+          empYoY: empYoY,
+          capPerEstAvg: sEst ? round2(capRounded / sEst) : null,
+          empPerEstAvg: sEst ? round2(sEmp / sEst) : null
+        };
+
+        // Precompute per-district rank, provincial share, and YoY
+        var rankedEst = rows.slice().sort(function (a, b) {
+          if (b.establishments !== a.establishments) return b.establishments - a.establishments;
+          return a.district_id < b.district_id ? -1 : 1;
+        });
+        rankedEst.forEach(function (r, idx) { r.rankEst = idx + 1; });
+
+        rows.forEach(function (r) {
+          r.capSharePct = capRounded > 0 ? round2((r.capital_million_baht / capRounded) * 100) : 0;
+          r.empSharePct = sEmp > 0 ? round2((r.employees_total / sEmp) * 100) : 0;
+          var prevR = (isCompD && distRowMap[y - 1]) ? distRowMap[y - 1][r.district_id] : null;
+          if (prevR) {
+            r.estDelta = r.establishments - prevR.establishments;
+            r.estYoY = prevR.establishments > 0 ? round2((r.estDelta / prevR.establishments) * 100) : null;
+            r.capYoY = prevR.capital_million_baht > 0 ? round2(((r.capital_million_baht - prevR.capital_million_baht) / prevR.capital_million_baht) * 100) : null;
+            r.empYoY = prevR.employees_total > 0 ? round2(((r.employees_total - prevR.employees_total) / prevR.employees_total) * 100) : null;
+          } else {
+            r.estDelta = null;
+            r.estYoY = null;
+            r.capYoY = null;
+            r.empYoY = null;
+          }
+        });
+      });
+
+      // Assert annual totals (using 18-district sums for 2560-2568) & mask non-comparable YoY
+      var totals = {};
+      var comparable = {};
+      var totalDelta = {};
+      var totalYoY = {};
+      var top3 = {};
+      var allCatRows = [];
+      var assertionErrors = [];
+
+      years.forEach(function (y) {
+        var rows = catByYear[y];
+        var catSum = 0;
+        rows.forEach(function (r) { catSum += (r.establishments || 0); });
+        var sum = distSums[y] ? distSums[y].est : catSum;
+        totals[y] = sum;
+        if (EXPECTED_TOTALS[y] !== sum) {
+          assertionErrors.push('Year ' + y + ': expected ' + EXPECTED_TOTALS[y] + ', got ' + sum);
+        }
+
+        var isComp = (y > 2558) && (eraOf[y] === eraOf[y - 1]);
+        comparable[y] = isComp;
+
+        if (isComp) {
+          var prevSum = totals[y - 1];
+          totalDelta[y] = sum - prevSum;
+          totalYoY[y] = round2(((sum - prevSum) / prevSum) * 100);
+        } else {
+          totalDelta[y] = null;
+          totalYoY[y] = null;
+        }
+
+        rows.forEach(function (r) {
+          r.yoy_pct_masked = isComp ? r.yoy_pct : null;
+          r.yoy_change_masked = isComp ? r.yoy_change : null;
+          allCatRows.push(r);
+        });
+
+        var sorted = rows.slice().sort(function (a, b) {
+          if (b.establishments !== a.establishments) return b.establishments - a.establishments;
+          return a.category_id < b.category_id ? -1 : 1;
+        });
+        var t3 = sorted.slice(0, 3);
+        var t3Sum = 0;
+        t3.forEach(function (x) { t3Sum += x.establishments; });
+        top3[y] = {
+          share: round2((t3Sum / sum) * 100),
+          sum: t3Sum,
+          items: t3.map(function (x) {
+            return { id: x.category_id, est: x.establishments, share: round2((x.establishments / sum) * 100) };
+          })
+        };
+      });
+
+      if (assertionErrors.length) {
+        console.error('[STORE ASSERTION FAILED]', assertionErrors);
+        var banner = document.getElementById('assertion-banner');
+        banner.style.display = 'block';
+        banner.textContent = 'Data integrity assertion failed: ' + assertionErrors.join(' | ');
+      }
+
+      return deepFreeze({
+        years: years,
+        eraOf: eraOf,
+        catOrder: catOrder,
+        catMeta: catMeta,
+        catByYear: catByYear,
+        catHeaders: parsedCat.headers,
+        allCatRows: allCatRows,
+        totals: totals,
+        comparable: comparable,
+        totalDelta: totalDelta,
+        totalYoY: totalYoY,
+        top3: top3,
+        distYears: distYears,
+        distOrder: distOrder,
+        distMeta: distMeta,
+        distByYear: distByYear,
+        distHeaders: parsedDist.headers,
+        allDistRows: allDistRows,
+        distRowMap: distRowMap,
+        distSums: distSums,
+        reportedDist: REPORTED_DISTRICT_TOTALS,
+        caveatYears: {
+          cat: { 2565: true, 2566: true },
+          dist: { 2567: true, 2568: true },
+          capUnit: { 2562: true, 2563: true, 2564: true, 2565: true }
+        }
+      });
+    }
+
+    var STORE = buildStore();
+
+    // Formatting helpers (invariant across languages)
+    var fmtIntObj = new Intl.NumberFormat('en-US', { maximumFractionDigits: 0 });
+    var fmt2Obj = new Intl.NumberFormat('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    function fmtInt(v) { return (v === null || v === undefined) ? 'N/A' : fmtIntObj.format(v); }
+    function fmt2(v) { return (v === null || v === undefined) ? 'N/A' : fmt2Obj.format(v); }
+    function fmtPct(v) { return (v === null || v === undefined) ? 'N/A' : fmt2Obj.format(v) + '%'; }
+    function fmtPctArrow(v) {
+      if (v === null || v === undefined) return 'N/A';
+      if (v > 0) return '▲ ' + fmt2Obj.format(v) + '%';
+      if (v < 0) return '▼ ' + fmt2Obj.format(Math.abs(v)) + '%';
+      return fmt2Obj.format(0) + '%';
+    }
+    function fmtDeltaArrow(v) {
+      if (v === null || v === undefined) return 'N/A';
+      if (v > 0) return '▲ ' + fmtIntObj.format(v);
+      if (v < 0) return '▼ ' + fmtIntObj.format(Math.abs(v));
+      return '0';
+    }
+
+    // State
+    var savedLang = 'th';
+    try {
+      var ls = localStorage.getItem('kalasin_dash_lang');
+      if (ls === 'th' || ls === 'en') savedLang = ls;
+    } catch (e) {}
+
+    var state = {
+      lang: savedLang,
+      era: 'all',
+      year: 2568,
+      cat: 'ALL',
+      dist: 'ALL',
+      tableTab: 'category',
+      tableScope: 'selected',
+      search: '',
+      sort: { key: 'establishments', dir: 'desc' }
+    };
+
+    // Translation helper
+    function t(key, vars) {
+      var l = state.lang;
+      var txt = null;
+      if (EXT[l] && EXT[l].ui && Object.prototype.hasOwnProperty.call(EXT[l].ui, key)) {
+        txt = EXT[l].ui[key];
+      } else if (BASE[l] && BASE[l].ui && Object.prototype.hasOwnProperty.call(BASE[l].ui, key)) {
+        txt = BASE[l].ui[key];
+      } else {
+        console.warn('[i18n missing]', l, key);
+        return key;
+      }
+      if (vars) {
+        Object.keys(vars).forEach(function (vk) {
+          txt = txt.split('{' + vk + '}').join(String(vars[vk]));
+        });
+      }
+      return txt;
+    }
+
+    function catName(id) {
+      var m = STORE.catMeta[id];
+      if (!m) return id;
+      return state.lang === 'en' ? m.en : m.th;
+    }
+
+    function distName(id) {
+      var m = STORE.distMeta[id];
+      if (!m) return id;
+      return state.lang === 'en' ? m.en : m.th;
+    }
+
+    function yearLabel(be) {
+      var ad = be - 543;
+      return state.lang === 'en' ? (ad + ' (B.E. ' + be + ')') : String(be);
+    }
+
+    function yearAxisLabel(be) {
+      var ad = be - 543;
+      return state.lang === 'en' ? String(ad) : String(be);
+    }
+
+    function eraYears(era) {
+      if (era === 'pre_2562') return [2558, 2559, 2560, 2561];
+      if (era === 'post_2562') return [2562, 2563, 2564, 2565, 2566, 2567, 2568];
+      return STORE.years.slice();
+    }
+
+    function clearEl(el) {
+      while (el.firstChild) el.removeChild(el.firstChild);
+    }
+
+    function makeNumSpan(rawVal, displayText, className) {
+      var sp = document.createElement('span');
+      if (className) sp.className = className + ' num';
+      else sp.className = 'num';
+      if (rawVal !== null && rawVal !== undefined && !isNaN(Number(rawVal))) {
+        sp.setAttribute('data-num', String(rawVal));
+      }
+      sp.textContent = displayText;
+      return sp;
+    }
+
+    // ECharts instances
+    var charts = {};
+    function getChart(id) {
+      if (!window.echarts) return null;
+      if (!charts[id]) {
+        charts[id] = echarts.init(document.getElementById(id), null, { renderer: 'canvas' });
+      }
+      return charts[id];
+    }
+
+    var COMMON_TOOLTIP = {
+      backgroundColor: '#0F172A',
+      borderColor: '#1F2A36',
+      borderWidth: 1,
+      textStyle: { color: '#E2E8F0', fontSize: 13.5, fontFamily: 'IBM Plex Sans Thai, Leelawadee UI, Tahoma, sans-serif' }
+    };
+
+    function populateFilterSelects() {
+      var yrs = eraYears(state.era);
+      if (yrs.indexOf(state.year) === -1) {
+        state.year = yrs[yrs.length - 1];
+      }
+
+      var yrSel = document.getElementById('filter-year');
+      clearEl(yrSel);
+      yrs.slice().reverse().forEach(function (y) {
+        var opt = document.createElement('option');
+        opt.value = String(y);
+        opt.textContent = yearLabel(y);
+        if (y === state.year) opt.selected = true;
+        yrSel.appendChild(opt);
+      });
+
+      var catSel = document.getElementById('filter-cat');
+      clearEl(catSel);
+      var optAllC = document.createElement('option');
+      optAllC.value = 'ALL';
+      optAllC.textContent = t('filters.all_categories');
+      catSel.appendChild(optAllC);
+      STORE.catOrder.forEach(function (id) {
+        var opt = document.createElement('option');
+        opt.value = id;
+        opt.textContent = id + ' · ' + catName(id);
+        if (id === state.cat) opt.selected = true;
+        catSel.appendChild(opt);
+      });
+
+      var distSel = document.getElementById('filter-dist');
+      clearEl(distSel);
+      var optAllD = document.createElement('option');
+      optAllD.value = 'ALL';
+      optAllD.textContent = t('filters.all_districts');
+      distSel.appendChild(optAllD);
+      STORE.distOrder.forEach(function (id) {
+        var opt = document.createElement('option');
+        opt.value = id;
+        opt.textContent = distName(id);
+        if (id === state.dist) opt.selected = true;
+        distSel.appendChild(opt);
+      });
+    }
+
+    function applyStaticI18n() {
+      document.title = t('dashboard.title');
+      var nodes = document.querySelectorAll('[data-i18n]');
+      for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var key = el.getAttribute('data-i18n');
+        el.textContent = t(key);
+      }
+
+      // Lang toggle state & tooltip
+      var langBtns = document.querySelectorAll('#lang-toggle button');
+      for (var j = 0; j < langBtns.length; j++) {
+        var b = langBtns[j];
+        b.classList.toggle('active', b.getAttribute('data-lang') === state.lang);
+      }
+      document.getElementById('lang-toggle').setAttribute('title', t('lang.switch_tooltip'));
+
+      // Era toggle state
+      var eraBtns = document.querySelectorAll('#era-toggle button');
+      for (var k = 0; k < eraBtns.length; k++) {
+        eraBtns[k].classList.toggle('active', eraBtns[k].getAttribute('data-era') === state.era);
+      }
+
+      // Table toggles & search placeholder
+      var tabBtns = document.querySelectorAll('#table-tab-toggle button');
+      for (var m = 0; m < tabBtns.length; m++) {
+        tabBtns[m].classList.toggle('active', tabBtns[m].getAttribute('data-tab') === state.tableTab);
+      }
+      var scBtns = document.querySelectorAll('#table-scope-toggle button');
+      for (var s = 0; s < scBtns.length; s++) {
+        scBtns[s].classList.toggle('active', scBtns[s].getAttribute('data-scope') === state.tableScope);
+      }
+      document.getElementById('table-search').setAttribute('placeholder', t('table.search'));
+
+      // Footer
+      document.getElementById('footer-source').textContent =
+        t('source.label') + ': ' + t('source.agency') + ' · ' + t('source.table_ref') + ' · ' + BUILD_INFO;
+
+      var fOrg = document.getElementById('footer-org');
+      clearEl(fOrg);
+      fOrg.appendChild(document.createTextNode(t('footer.org_prefix')));
+      var webLink = document.createElement('a');
+      webLink.href = 'https://kalasin.nso.go.th';
+      webLink.target = '_blank';
+      webLink.rel = 'noopener noreferrer';
+      webLink.textContent = 'https://kalasin.nso.go.th';
+      fOrg.appendChild(webLink);
+      fOrg.appendChild(document.createTextNode(', Email: '));
+      var mailLink = document.createElement('a');
+      mailLink.href = 'mailto:saraban_kalasin@nso.mail.go.th';
+      mailLink.textContent = 'saraban_kalasin@nso.mail.go.th';
+      fOrg.appendChild(mailLink);
+    }
+
+    function renderKPIs() {
+      var y = state.year;
+      var isDistSelected = (state.dist !== 'ALL');
+      var dRow = (isDistSelected && STORE.distRowMap[y]) ? STORE.distRowMap[y][state.dist] : null;
+      var dLabel = isDistSelected ? distName(state.dist) : '';
+
+      // Scope pills on KPI cards
+      ['c1', 'c2', 'c3'].forEach(function (cid) {
+        var b = document.getElementById(cid + '-scope-badge');
+        if (isDistSelected) {
+          b.style.display = 'inline-flex';
+          b.textContent = dLabel;
+        } else {
+          b.style.display = 'none';
+        }
+      });
+      document.getElementById('c4-scope-badge').style.display = isDistSelected ? 'inline-flex' : 'none';
+
+      // C1: Total Establishments
+      var c1Val = document.getElementById('c1-value');
+      var c1Unit = document.getElementById('c1-unit');
+      var c1Badge = document.getElementById('c1-warn-badge');
+      c1Badge.style.display = 'none';
+      var c1Meta = document.getElementById('c1-meta');
+      clearEl(c1Meta);
+
+      if (isDistSelected) {
+        if (!dRow) {
+          c1Val.removeAttribute('data-num');
+          c1Val.textContent = 'N/A';
+          c1Unit.style.display = 'none';
+          var noD1 = document.createElement('div');
+          noD1.textContent = t('kpi.no_district_data');
+          c1Meta.appendChild(noD1);
+        } else {
+          c1Val.setAttribute('data-num', String(dRow.establishments));
+          c1Val.textContent = fmtInt(dRow.establishments);
+          c1Unit.style.display = '';
+
+          if (y === 2560) {
+            var d1First = document.createElement('div');
+            d1First.textContent = t('kpi.first_district_year');
+            c1Meta.appendChild(d1First);
+          } else if (!STORE.comparable[y]) {
+            var wb1 = document.createElement('span');
+            wb1.className = 'pill pill-amber';
+            wb1.style.alignSelf = 'flex-start';
+            wb1.textContent = '⚠ ' + t('kpi.not_comparable');
+            c1Meta.appendChild(wb1);
+          } else {
+            var dLine = document.createElement('div');
+            var dCls = dRow.estDelta > 0 ? 'delta-pos' : (dRow.estDelta < 0 ? 'delta-neg' : 'delta-zero');
+            dLine.appendChild(makeNumSpan(dRow.estDelta, fmtDeltaArrow(dRow.estDelta), dCls));
+            dLine.appendChild(document.createTextNode(' ' + t('units.establishments') + ' ('));
+            dLine.appendChild(makeNumSpan(dRow.estYoY, fmtPctArrow(dRow.estYoY), dCls));
+            dLine.appendChild(document.createTextNode(') ' + t('kpi.vs_prev_year')));
+            c1Meta.appendChild(dLine);
+          }
+          var srLine = document.createElement('div');
+          srLine.textContent = t('kpi.share_and_rank', { share: fmtPct(dRow.share_pct), rank: dRow.rankEst });
+          c1Meta.appendChild(srLine);
+        }
+      } else {
+        var tot = STORE.totals[y];
+        c1Val.setAttribute('data-num', String(tot));
+        c1Val.textContent = fmtInt(tot);
+        c1Unit.style.display = '';
+
+        if (y === 2558) {
+          var d1 = document.createElement('div');
+          d1.textContent = t('kpi.first_year');
+          c1Meta.appendChild(d1);
+        } else if (!STORE.comparable[y]) {
+          var warnBadge = document.createElement('span');
+          warnBadge.className = 'pill pill-amber';
+          warnBadge.style.alignSelf = 'flex-start';
+          warnBadge.textContent = '⚠ ' + t('kpi.not_comparable');
+          c1Meta.appendChild(warnBadge);
+        } else {
+          var delta = STORE.totalDelta[y];
+          var pct = STORE.totalYoY[y];
+          var line = document.createElement('div');
+          var cls = delta > 0 ? 'delta-pos' : (delta < 0 ? 'delta-neg' : 'delta-zero');
+          line.appendChild(makeNumSpan(delta, fmtDeltaArrow(delta), cls));
+          line.appendChild(document.createTextNode(' ' + t('units.establishments') + ' ('));
+          line.appendChild(makeNumSpan(pct, fmtPctArrow(pct), cls));
+          line.appendChild(document.createTextNode(') ' + t('kpi.vs_prev_year')));
+          c1Meta.appendChild(line);
+        }
+      }
+
+      // C2 & C3: Capital & Employees (Selected District or Provincial 18-district sum)
+      var sumD = STORE.distSums[y];
+      var c2Val = document.getElementById('c2-value');
+      var c2Unit = document.getElementById('c2-unit');
+      var c2Meta = document.getElementById('c2-meta');
+      var c2Badge = document.getElementById('c2-warn-badge');
+      clearEl(c2Meta);
+
+      var c3Val = document.getElementById('c3-value');
+      var c3Unit = document.getElementById('c3-unit');
+      var c3Meta = document.getElementById('c3-meta');
+      var c3Badge = document.getElementById('c3-warn-badge');
+      clearEl(c3Meta);
+
+      var activeCap = isDistSelected ? (dRow ? dRow.capital_million_baht : null) : (sumD ? sumD.cap : null);
+      var activeCapYoY = isDistSelected ? (dRow ? dRow.capYoY : null) : (sumD ? sumD.capYoY : null);
+      var activeCapAvg = isDistSelected ? (dRow ? dRow.capPerEst : null) : (sumD ? sumD.capPerEstAvg : null);
+      var activeEmp = isDistSelected ? (dRow ? dRow.employees_total : null) : (sumD ? sumD.emp : null);
+      var activeMale = isDistSelected ? (dRow ? dRow.employees_male : null) : (sumD ? sumD.male : null);
+      var activeFemale = isDistSelected ? (dRow ? dRow.employees_female : null) : (sumD ? sumD.female : null);
+      var activeEmpYoY = isDistSelected ? (dRow ? dRow.empYoY : null) : (sumD ? sumD.empYoY : null);
+      var activeEmpAvg = isDistSelected ? (dRow ? dRow.empPerEst : null) : (sumD ? sumD.empPerEstAvg : null);
+
+      if (activeCap === null || activeEmp === null) {
+        c2Val.removeAttribute('data-num');
+        c2Val.textContent = 'N/A';
+        c2Unit.style.display = 'none';
+        c2Badge.style.display = 'none';
+        var noD2 = document.createElement('div');
+        noD2.textContent = t('kpi.no_district_data');
+        c2Meta.appendChild(noD2);
+
+        c3Val.removeAttribute('data-num');
+        c3Val.textContent = 'N/A';
+        c3Unit.style.display = 'none';
+        c3Badge.style.display = 'none';
+        var noD3 = document.createElement('div');
+        noD3.textContent = t('kpi.no_district_data');
+        c3Meta.appendChild(noD3);
+      } else {
+        // C2 Capital
+        c2Val.setAttribute('data-num', String(activeCap));
+        c2Val.textContent = fmt2(activeCap);
+        c2Unit.style.display = '';
+        c2Badge.style.display = 'none';
+
+        if (activeCapYoY !== null) {
+          var capYoyLine = document.createElement('div');
+          var capCls = activeCapYoY > 0 ? 'delta-pos' : (activeCapYoY < 0 ? 'delta-neg' : 'delta-zero');
+          capYoyLine.appendChild(makeNumSpan(activeCapYoY, fmtPctArrow(activeCapYoY), capCls));
+          capYoyLine.appendChild(document.createTextNode(' ' + t('kpi.vs_prev_year')));
+          c2Meta.appendChild(capYoyLine);
+        }
+        var capAvgLine = document.createElement('div');
+        capAvgLine.appendChild(document.createTextNode(t('kpi.avg_per_est') + ': '));
+        capAvgLine.appendChild(makeNumSpan(activeCapAvg, fmt2(activeCapAvg), ''));
+        capAvgLine.appendChild(document.createTextNode(' ' + t('units.mb_per_est')));
+        c2Meta.appendChild(capAvgLine);
+
+        // C3 Employees
+        c3Val.setAttribute('data-num', String(activeEmp));
+        c3Val.textContent = fmtInt(activeEmp);
+        c3Unit.style.display = '';
+        c3Badge.style.display = 'none';
+
+        var gLine = document.createElement('div');
+        if (activeMale === null || activeFemale === null) {
+          gLine.textContent = t('kpi.gender_not_reported');
+        } else {
+          gLine.appendChild(document.createTextNode(t('kpi.male') + ' '));
+          gLine.appendChild(makeNumSpan(activeMale, fmtInt(activeMale), ''));
+          gLine.appendChild(document.createTextNode(' · ' + t('kpi.female') + ' '));
+          gLine.appendChild(makeNumSpan(activeFemale, fmtInt(activeFemale), ''));
+        }
+        c3Meta.appendChild(gLine);
+
+        var empSubLine = document.createElement('div');
+        if (activeEmpYoY !== null) {
+          var empCls = activeEmpYoY > 0 ? 'delta-pos' : (activeEmpYoY < 0 ? 'delta-neg' : 'delta-zero');
+          empSubLine.appendChild(makeNumSpan(activeEmpYoY, fmtPctArrow(activeEmpYoY), empCls));
+          empSubLine.appendChild(document.createTextNode(' · '));
+        }
+        empSubLine.appendChild(document.createTextNode(t('kpi.avg_per_est') + ': '));
+        empSubLine.appendChild(makeNumSpan(activeEmpAvg, fmt2(activeEmpAvg), ''));
+        empSubLine.appendChild(document.createTextNode(' ' + t('units.persons_per_est')));
+        c3Meta.appendChild(empSubLine);
+      }
+
+      // C4: Top-3 Share
+      var t3 = STORE.top3[y];
+      var c4Val = document.getElementById('c4-value');
+      c4Val.setAttribute('data-num', String(t3.share));
+      c4Val.textContent = fmtPct(t3.share);
+
+      var c4Meta = document.getElementById('c4-meta');
+      clearEl(c4Meta);
+      var ul = document.createElement('ul');
+      ul.className = 'top3-list';
+      t3.items.forEach(function (item, idx) {
+        var li = document.createElement('li');
+        var nm = document.createElement('span');
+        nm.className = 'top3-name';
+        nm.textContent = (idx + 1) + '. ' + catName(item.id);
+        nm.title = catName(item.id);
+        var vl = document.createElement('span');
+        vl.appendChild(makeNumSpan(item.est, fmtInt(item.est), ''));
+        vl.appendChild(document.createTextNode(' ('));
+        vl.appendChild(makeNumSpan(item.share, fmtPct(item.share), ''));
+        vl.appendChild(document.createTextNode(')'));
+        li.appendChild(nm);
+        li.appendChild(vl);
+        ul.appendChild(li);
+      });
+      c4Meta.appendChild(ul);
+    }
+
+    function renderChartD() {
+      var chart = getChart('chart-d');
+      var isAllCat = (state.cat === 'ALL');
+      var isDistMode = (isAllCat && state.dist !== 'ALL');
+      var yrs = eraYears(state.era);
+      if (isDistMode) {
+        yrs = yrs.filter(function (y) { return y >= 2560; });
+      }
+
+      if (isDistMode) {
+        document.getElementById('d-title').textContent = t('charts.trend_category_title', { name: distName(state.dist) });
+      } else {
+        document.getElementById('d-title').textContent = isAllCat
+          ? t('charts.trend_title')
+          : t('charts.trend_category_title', { name: catName(state.cat) });
+      }
+
+      document.getElementById('d-warn-badge').style.display = 'none';
+      document.getElementById('d-strip').style.display = 'none';
+
+      if (!chart) return;
+
+      var xData = yrs.map(String);
+      var preData = [];
+      var postData = [];
+
+      yrs.forEach(function (y) {
+        var val = null;
+        if (isDistMode) {
+          var dr = STORE.distRowMap[y] ? STORE.distRowMap[y][state.dist] : null;
+          val = dr ? dr.establishments : null;
+        } else if (isAllCat) {
+          val = STORE.totals[y];
+        } else {
+          var row = STORE.catByYear[y].filter(function (r) { return r.category_id === state.cat; })[0];
+          val = row ? row.establishments : null;
+        }
+        var era = STORE.eraOf[y];
+        var isPre = (era === 'pre_2562');
+        var baseColor = isPre ? '#94A3B8' : '#38BDF8';
+        var glow = isPre ? 'rgba(148, 163, 184, 0.6)' : 'rgba(56, 189, 248, 0.8)';
+        var isSel = (y === state.year);
+        var item = {
+          value: val,
+          symbolSize: isSel ? 14 : 9,
+          itemStyle: {
+            color: isSel ? '#F8FAFC' : baseColor,
+            borderColor: isSel ? baseColor : '#0B0F14',
+            borderWidth: isSel ? 3 : 2,
+            shadowColor: glow,
+            shadowBlur: isSel ? 18 : 10
+          }
+        };
+        if (y === 2562 && state.era === 'all') {
+          item.label = { position: 'bottom', distance: 10, color: '#E2E8F0' };
+        }
+        if (isPre) { preData.push(item); postData.push(null); }
+        else { preData.push(null); postData.push(item); }
+      });
+
+      function neonLine(name, color, glow, areaTop, data, labelColor) {
+        return {
+          name: name,
+          type: 'line',
+          data: data,
+          connectNulls: false,
+          smooth: 0.2,
+          smoothMonotone: 'x',
+          symbol: 'circle',
+          showSymbol: true,
+          z: 3,
+          lineStyle: { width: 3, color: color, cap: 'round', shadowColor: glow, shadowBlur: 14, shadowOffsetY: 4 },
+          areaStyle: {
+            color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
+              { offset: 0, color: areaTop },
+              { offset: 1, color: 'rgba(11, 15, 20, 0)' }
+            ])
+          },
+          emphasis: { focus: 'series', scale: 1.4 },
+          label: {
+            show: true, position: 'top', distance: 8,
+            color: labelColor, fontSize: 13, fontWeight: 700,
+            textBorderColor: '#0B0F14', textBorderWidth: 3,
+            formatter: function (p) { return (p.value !== null && p.value !== undefined) ? fmtInt(p.value) : ''; }
+          }
+        };
+      }
+
+      var preSeries = neonLine(t('era.pre_2562'), '#94A3B8', 'rgba(148, 163, 184, 0.6)', 'rgba(148, 163, 184, 0.28)', preData, '#CBD5E1');
+      var postSeries = neonLine(t('era.post_2562'), '#38BDF8', 'rgba(56, 189, 248, 0.8)', 'rgba(56, 189, 248, 0.38)', postData, '#E2E8F0');
+
+      if (state.era === 'all') {
+        var preStartX = isDistMode ? '2560' : '2558';
+        preSeries.markArea = {
+          silent: true,
+          data: [
+            [
+              {
+                xAxis: preStartX,
+                itemStyle: { color: 'rgba(100, 116, 139, 0.10)' },
+                label: { show: true, position: 'insideTop', distance: 6, color: '#94A3B8', fontSize: 12.5, formatter: t('charts.era_pre_band') }
+              },
+              { xAxis: '2561' }
+            ],
+            [
+              {
+                xAxis: '2562',
+                itemStyle: { color: 'rgba(56, 189, 248, 0.08)' },
+                label: { show: true, position: 'insideTop', distance: 6, color: '#38BDF8', fontSize: 12.5, formatter: t('charts.era_post_band') }
+              },
+              { xAxis: '2568' }
+            ]
+          ]
+        };
+        postSeries.markLine = {
+          symbol: ['none', 'none'],
+          silent: true,
+          lineStyle: { color: '#34D399', type: 'dashed', width: 1.5, opacity: 0.7 },
+          label: {
+            show: true,
+            position: 'end',
+            distance: 26,
+            color: '#34D399',
+            fontSize: 12,
+            fontWeight: 600,
+            backgroundColor: 'rgba(11, 15, 20, 0.88)',
+            padding: [3, 7],
+            borderRadius: 4,
+            formatter: t('charts.structural_break_marker')
+          },
+          data: [{ xAxis: '2562' }]
+        };
+      }
+
+      var seriesList = [preSeries, postSeries];
+      var idx2561 = yrs.indexOf(2561);
+      var idx2562 = yrs.indexOf(2562);
+      if (state.era === 'all' && idx2561 !== -1 && idx2562 !== -1 && preData[idx2561] && postData[idx2562]) {
+        seriesList.push({
+          name: t('charts.bridge_2562_label'),
+          type: 'line',
+          data: [],
+          silent: true,
+          tooltip: { show: false },
+          z: 2,
+          markLine: {
+            symbol: ['none', 'none'],
+            silent: true,
+            lineStyle: { color: '#34D399', type: 'dashed', width: 2 },
+            label: {
+              show: true,
+              position: 'middle',
+              color: '#34D399',
+              fontSize: 11.5,
+              fontWeight: 700,
+              lineHeight: 15,
+              width: 92,
+              overflow: 'break',
+              backgroundColor: 'rgba(11, 15, 20, 0.92)',
+              borderColor: 'rgba(52, 211, 153, 0.5)',
+              borderWidth: 1,
+              padding: [3, 6],
+              borderRadius: 6,
+              formatter: t('charts.bridge_2562_label')
+            },
+            data: [[
+              { coord: ['2561', preData[idx2561].value] },
+              { coord: ['2562', postData[idx2562].value] }
+            ]]
+          }
+        });
+      }
+
+      var opt = {
+        backgroundColor: 'transparent',
+        aria: { enabled: true },
+        grid: { left: 58, right: 26, top: 84, bottom: state.lang === 'en' ? 50 : 36 },
+        tooltip: Object.assign({}, COMMON_TOOLTIP, {
+          trigger: 'axis',
+          axisPointer: { type: 'line', lineStyle: { color: 'rgba(56, 189, 248, 0.5)', type: 'dashed', width: 1 } },
+          formatter: function (params) {
+            var p = params.filter(function (x) { return x.value !== null && x.value !== undefined; })[0];
+            if (!p) return '';
+            var yr = Number(p.axisValue);
+            var lines = ['<strong>' + yearLabel(yr) + '</strong>'];
+            lines.push(t('table.col_establishments') + ': <strong>' + fmtInt(p.value) + '</strong>');
+            if (isDistMode) {
+              var drTip = STORE.distRowMap[yr] ? STORE.distRowMap[yr][state.dist] : null;
+              if (drTip) {
+                if (drTip.estYoY !== null) {
+                  lines.push(t('table.col_yoy_pct') + ': ' + fmtPctArrow(drTip.estYoY));
+                } else if (yr === 2562) {
+                  lines.push('<span style="color:#FBBF24">' + t('kpi.not_comparable') + '</span>');
+                }
+                lines.push(t('table.col_capital') + ': ' + fmt2(drTip.capital_million_baht));
+                lines.push(t('table.col_employees') + ': ' + fmtInt(drTip.employees_total));
+              }
+            } else if (isAllCat) {
+              if (STORE.comparable[yr]) {
+                lines.push(t('table.col_yoy_pct') + ': ' + fmtPctArrow(STORE.totalYoY[yr]));
+              } else if (yr === 2562) {
+                lines.push('<span style="color:#FBBF24">' + t('kpi.not_comparable') + '</span>');
+              }
+            }
+            return lines.join('<br>');
+          }
+        }),
+        xAxis: {
+          type: 'category',
+          boundaryGap: true,
+          data: xData,
+          axisLine: { lineStyle: { color: '#1F2A36' } },
+          axisLabel: {
+            color: '#CBD5E1',
+            fontSize: 12.5,
+            formatter: function (v) { return yearAxisLabel(Number(v)); }
+          }
+        },
+        yAxis: {
+          type: 'value',
+          min: 0,
+          max: function (v) {
+            var step = v.max >= 200 ? 100 : (v.max >= 40 ? 20 : (v.max >= 10 ? 5 : 2));
+            return Math.ceil((v.max * 1.24) / step) * step;
+          },
+          name: t('charts.axis_establishments'),
+          nameGap: 10,
+          nameTextStyle: { color: '#94A3B8', fontSize: 12.5, align: 'left' },
+          axisLine: { show: false },
+          splitLine: { lineStyle: { color: '#1A2430' } },
+          axisLabel: { color: '#94A3B8', fontSize: 12, formatter: function (v) { return fmtInt(v); } }
+        },
+        series: seriesList
+      };
+
+      chart.setOption(opt, true);
+    }
+
+    function neonBarGrad(cStart, cEnd, dir) {
+      var isNeg = (dir === 'neg');
+      return new echarts.graphic.LinearGradient(isNeg ? 1 : 0, 0, isNeg ? 0 : 1, 0, [
+        { offset: 0, color: cStart },
+        { offset: 1, color: cEnd }
+      ]);
+    }
+
+    function renderChartF() {
+      var chart = getChart('chart-f');
+      var y = state.year;
+      document.getElementById('f-sub').textContent = yearLabel(y);
+
+      var rows = STORE.catByYear[y].slice();
+      var nonZero = rows.filter(function (r) { return r.establishments > 0; });
+      var zeroCount = rows.length - nonZero.length;
+      nonZero.sort(function (a, b) {
+        if (a.establishments !== b.establishments) return a.establishments - b.establishments;
+        return b.category_id < a.category_id ? -1 : 1;
+      });
+
+      document.getElementById('f-footnote').textContent =
+        zeroCount > 0 ? t('charts.hidden_zero', { n: zeroCount }) : '';
+
+      if (!chart) return;
+
+      var yLabels = nonZero.map(function (r) { return catName(r.category_id); });
+      var sData = nonZero.map(function (r) {
+        var sel = (state.cat === r.category_id);
+        return {
+          value: r.establishments,
+          catId: r.category_id,
+          share: r.share_pct,
+          itemStyle: {
+            color: sel ? neonBarGrad('#059669', '#34D399') : neonBarGrad('#0284C7', '#38BDF8'),
+            borderColor: sel ? '#6EE7B7' : '#7DD3FC',
+            borderWidth: sel ? 1.4 : 1,
+            shadowColor: sel ? 'rgba(52, 211, 153, 0.55)' : 'rgba(56, 189, 248, 0.45)',
+            shadowBlur: sel ? 14 : 10,
+            borderRadius: [0, 6, 6, 0]
+          }
+        };
+      });
+
+      chart.setOption({
+        backgroundColor: 'transparent',
+        grid: { left: 245, right: 102, top: 14, bottom: 28 },
+        tooltip: Object.assign({}, COMMON_TOOLTIP, {
+          trigger: 'axis',
+          axisPointer: { type: 'shadow' },
+          formatter: function (params) {
+            var p = params[0];
+            if (!p) return '';
+            var d = p.data;
+            return '<strong>' + catName(d.catId) + '</strong> (' + d.catId + ')<br>' +
+              t('table.col_establishments') + ': <strong>' + fmtInt(d.value) + '</strong><br>' +
+              t('table.col_share_pct') + ': ' + fmtPct(d.share);
+          }
+        }),
+        xAxis: {
+          type: 'value',
+          splitLine: { lineStyle: { color: '#1A2430' } },
+          axisLabel: { color: '#94A3B8', fontSize: 12, formatter: function (v) { return fmtInt(v); } }
+        },
+        yAxis: {
+          type: 'category',
+          data: yLabels,
+          axisLine: { lineStyle: { color: '#1F2A36' } },
+          axisLabel: {
+            color: '#CBD5E1',
+            fontSize: 13,
+            width: 230,
+            overflow: 'truncate'
+          }
+        },
+        series: [{
+          type: 'bar',
+          barMaxWidth: 20,
+          data: sData,
+          label: {
+            show: true,
+            position: 'right',
+            color: '#E2E8F0',
+            fontSize: 12.5,
+            formatter: function (p) { return fmtInt(p.value) + ' (' + fmtPct(p.data.share) + ')'; }
+          }
+        }]
+      }, true);
+    }
+
+    function renderChartG() {
+      var y = state.year;
+      document.getElementById('g-sub').textContent = yearLabel(y);
+
+      document.getElementById('g-warn-badge').style.display = 'none';
+      document.getElementById('g-strip').style.display = 'none';
+
+      var box = document.getElementById('chart-g');
+      var empty = document.getElementById('g-empty');
+      var foot = document.getElementById('g-footnote');
+
+      if (!STORE.comparable[y]) {
+        box.style.display = 'none';
+        empty.style.display = 'flex';
+        foot.textContent = '';
+        return;
+      }
+      box.style.display = 'block';
+      empty.style.display = 'none';
+
+      var rows = STORE.catByYear[y].slice();
+      var naNames = [];
+      var valid = [];
+      rows.forEach(function (r) {
+        if (r.yoy_pct_masked === null) {
+          naNames.push(catName(r.category_id));
+        } else {
+          valid.push(r);
+        }
+      });
+
+      valid.sort(function (a, b) {
+        if (a.yoy_pct_masked !== b.yoy_pct_masked) return a.yoy_pct_masked - b.yoy_pct_masked;
+        return a.category_id < b.category_id ? -1 : 1;
+      });
+
+      foot.textContent = naNames.length ? t('charts.na_categories', { list: naNames.join(', ') }) : '';
+
+      var chart = getChart('chart-g');
+      if (!chart) return;
+
+      var yLabels = valid.map(function (r) { return catName(r.category_id); });
+      var sData = valid.map(function (r) {
+        var v = r.yoy_pct_masked;
+        var sel = (state.cat === r.category_id);
+        var barColor = v > 0
+          ? neonBarGrad('#059669', '#34D399', 'pos')
+          : (v < 0 ? neonBarGrad('#E11D48', '#FB7185', 'neg') : '#475569');
+        var edgeColor = sel ? '#F8FAFC' : (v > 0 ? '#6EE7B7' : (v < 0 ? '#FDA4AF' : 'transparent'));
+        var glowColor = v > 0 ? 'rgba(52, 211, 153, 0.45)' : (v < 0 ? 'rgba(251, 113, 133, 0.45)' : 'transparent');
+        return {
+          value: v,
+          catId: r.category_id,
+          est: r.establishments,
+          prev: r.prev_year_establishments,
+          delta: r.yoy_change_masked,
+          itemStyle: {
+            color: barColor,
+            borderColor: edgeColor,
+            borderWidth: sel ? 1.8 : (v === 0 ? 0 : 1),
+            shadowColor: glowColor,
+            shadowBlur: v === 0 ? 0 : (sel ? 14 : 10),
+            borderRadius: v >= 0 ? [0, 5, 5, 0] : [5, 0, 0, 5]
+          },
+          label: {
+            position: v >= 0 ? 'right' : 'left'
+          }
+        };
+      });
+
+      chart.setOption({
+        backgroundColor: 'transparent',
+        grid: { left: 240, right: 86, top: 14, bottom: 28 },
+        tooltip: Object.assign({}, COMMON_TOOLTIP, {
+          trigger: 'axis',
+          axisPointer: { type: 'shadow' },
+          formatter: function (params) {
+            var p = params[0];
+            if (!p) return '';
+            var d = p.data;
+            return '<strong>' + catName(d.catId) + '</strong><br>' +
+              fmtInt(d.prev) + ' → ' + fmtInt(d.est) + ' (' + fmtDeltaArrow(d.delta) + ')<br>' +
+              t('table.col_yoy_pct') + ': <strong>' + fmtPctArrow(d.value) + '</strong>';
+          }
+        }),
+        xAxis: {
+          type: 'value',
+          min: function (v) {
+            if (v.min >= 0) return 0;
+            var span = Math.max(v.max - v.min, 20);
+            return Math.floor((v.min - span * 0.28) / 5) * 5;
+          },
+          splitLine: { lineStyle: { color: '#1A2430' } },
+          axisLabel: { color: '#94A3B8', fontSize: 12, formatter: function (v) { return v + '%'; } }
+        },
+        yAxis: {
+          type: 'category',
+          data: yLabels,
+          axisLine: { lineStyle: { color: '#1F2A36' } },
+          axisLabel: { color: '#CBD5E1', fontSize: 13, width: 225, overflow: 'truncate' }
+        },
+        series: [{
+          type: 'bar',
+          barMaxWidth: 18,
+          data: sData,
+          label: {
+            show: true,
+            color: '#E2E8F0',
+            fontSize: 12.5,
+            formatter: function (p) { return fmtPctArrow(p.value); }
+          }
+        }]
+      }, true);
+    }
+
+    function renderChartH() {
+      var chart = getChart('chart-h');
+      var y = state.year;
+      document.getElementById('h-sub').textContent = yearLabel(y);
+      if (!chart) return;
+
+      var nonZero = STORE.catByYear[y].filter(function (r) { return r.establishments > 0; });
+      nonZero.sort(function (a, b) { return b.establishments - a.establishments; });
+
+      var data = nonZero.map(function (r, idx) {
+        var isSel = (state.cat === r.category_id);
+        return {
+          name: catName(r.category_id),
+          value: r.establishments,
+          catId: r.category_id,
+          share: r.share_pct,
+          itemStyle: {
+            color: isSel ? '#34D399' : TREEMAP_PALETTE[idx % TREEMAP_PALETTE.length],
+            borderColor: isSel ? '#F8FAFC' : '#0B0F14',
+            borderWidth: isSel ? 2.5 : 1.5
+          }
+        };
+      });
+
+      chart.setOption({
+        backgroundColor: 'transparent',
+        tooltip: Object.assign({}, COMMON_TOOLTIP, {
+          formatter: function (info) {
+            var d = info.data;
+            if (!d) return '';
+            return '<strong>' + d.name + '</strong><br>' +
+              t('table.col_establishments') + ': <strong>' + fmtInt(d.value) + '</strong><br>' +
+              t('table.col_share_pct') + ': ' + fmtPct(d.share);
+          }
+        }),
+        series: [{
+          type: 'treemap',
+          left: 4, right: 4, top: 4, bottom: 4,
+          roam: false,
+          nodeClick: false,
+          breadcrumb: { show: false },
+          label: {
+            show: true,
+            color: '#06131F',
+            fontWeight: 700,
+            fontSize: 13,
+            formatter: function (p) {
+              var d = p.data;
+              return d.name + '\n' + fmtPct(d.share);
+            }
+          },
+          upperLabel: { show: false },
+          data: data
+        }]
+      }, true);
+    }
+
+    function renderChartI() {
+      var chart = getChart('chart-i');
+      if (!chart) return;
+
+      var preYrs = [2560, 2561];
+      var postYrs = [2562, 2563, 2564, 2565, 2566, 2567, 2568];
+      var distIds = STORE.distOrder.slice().reverse();
+
+      function yAxisLabels(showLabels) {
+        return {
+          type: 'category',
+          data: distIds.map(function (id) { return id; }),
+          axisLine: { lineStyle: { color: '#1F2A36' } },
+          axisTick: { show: showLabels },
+          axisLabel: {
+            show: showLabels,
+            color: '#CBD5E1',
+            fontSize: 12.5,
+            formatter: function (id) {
+              var nm = distName(id);
+              return (state.dist === id) ? '{sel|' + nm + '}' : nm;
+            },
+            rich: {
+              sel: { color: '#34D399', fontWeight: 700, fontSize: 13 }
+            }
+          }
+        };
+      }
+
+      var allYrs = preYrs.concat(postYrs);
+      var preData = [], preMax = 0;
+      preYrs.forEach(function (y, xi) {
+        distIds.forEach(function (did, yi) {
+          var row = STORE.distByYear[y].filter(function (r) { return r.district_id === did; })[0];
+          var val = row ? row.establishments : 0;
+          if (val > preMax) preMax = val;
+          preData.push([xi, yi, val, y, did]);
+        });
+      });
+
+      var postData = [], postMax = 0;
+      var postOffset = (state.era === 'all') ? preYrs.length : 0;
+      postYrs.forEach(function (y, xi) {
+        distIds.forEach(function (did, yi) {
+          var row = STORE.distByYear[y].filter(function (r) { return r.district_id === did; })[0];
+          var val = row ? row.establishments : 0;
+          if (val > postMax) postMax = val;
+          postData.push([xi + postOffset, yi, val, y, did]);
+        });
+      });
+
+      var heatTop = state.lang === 'en' ? 46 : 34;
+      var activeYrs = (state.era === 'pre_2562') ? preYrs : ((state.era === 'post_2562') ? postYrs : allYrs);
+      var cellStyle = { color: '#151E28', borderColor: '#0B0F14', borderWidth: 1.5 };
+      var cellLabel = {
+        show: true,
+        color: '#F8FAFC',
+        fontSize: 12,
+        fontWeight: 500,
+        formatter: function (p) { return fmtInt(p.data[2]); }
+      };
+
+      var grids = [{ left: 175, right: 16, top: heatTop, bottom: 14 }];
+      var xAxes = [{
+        type: 'category',
+        position: 'top',
+        gridIndex: 0,
+        data: activeYrs.map(String),
+        axisLine: { lineStyle: { color: '#1F2A36' } },
+        axisLabel: { color: '#38BDF8', fontSize: 12, fontWeight: 600, formatter: function (v) { return yearAxisLabel(Number(v)); } }
+      }];
+      var yAxes = [Object.assign(yAxisLabels(true), { gridIndex: 0 })];
+      var series = [];
+
+      if (state.era === 'all') {
+        series = [
+          {
+            name: t('era.pre_2562'), type: 'heatmap', xAxisIndex: 0, yAxisIndex: 0,
+            data: preData,
+            itemStyle: cellStyle,
+            label: cellLabel
+          },
+          {
+            name: t('era.post_2562'), type: 'heatmap', xAxisIndex: 0, yAxisIndex: 0,
+            data: postData,
+            itemStyle: cellStyle,
+            label: cellLabel
+          }
+        ];
+      } else if (state.era === 'pre_2562') {
+        series = [{
+          name: t('era.pre_2562'), type: 'heatmap', xAxisIndex: 0, yAxisIndex: 0,
+          data: preData,
+          itemStyle: cellStyle,
+          label: cellLabel
+        }];
+      } else {
+        series = [{
+          name: t('era.post_2562'), type: 'heatmap', xAxisIndex: 0, yAxisIndex: 0,
+          data: postData,
+          itemStyle: cellStyle,
+          label: cellLabel
+        }];
+      }
+
+      chart.setOption({
+        backgroundColor: 'transparent',
+        grid: grids,
+        tooltip: Object.assign({}, COMMON_TOOLTIP, {
+          formatter: function (p) {
+            var d = p.data;
+            return '<strong>' + distName(d[4]) + '</strong><br>' +
+              yearLabel(d[3]) + ': <strong>' + fmtInt(d[2]) + '</strong> ' + t('units.establishments');
+          }
+        }),
+        xAxis: xAxes,
+        yAxis: yAxes,
+        series: series
+      }, true);
+    }
+
+    function renderDistrictBars() {
+      var y = state.year;
+      var hasDist = !!STORE.distByYear[y];
+
+      ['j', 'k', 'l'].forEach(function (id) {
+        document.getElementById(id + '-sub').textContent = yearLabel(y);
+        document.getElementById('chart-' + id).style.display = hasDist ? 'block' : 'none';
+        document.getElementById(id + '-empty').style.display = hasDist ? 'none' : 'flex';
+      });
+      document.getElementById('k-warn-badge').style.display = 'none';
+
+      var lNotesBtn = document.getElementById('l-notes-btn');
+
+      if (!hasDist) {
+        lNotesBtn.style.display = 'none';
+        return;
+      }
+
+      var rows = STORE.distByYear[y];
+      var lNotedRows = rows.filter(function (r) {
+        return r.employees_unspecified !== null && r.employees_unspecified !== 0;
+      });
+      lNotesBtn.style.display = lNotedRows.length > 0 ? 'inline-flex' : 'none';
+
+      // J: District Ranking
+      var chartJ = getChart('chart-j');
+      if (chartJ) {
+        var sJ = rows.slice().sort(function (a, b) {
+          if (a.establishments !== b.establishments) return a.establishments - b.establishments;
+          return b.district_id < a.district_id ? -1 : 1;
+        });
+        chartJ.setOption({
+          backgroundColor: 'transparent',
+          grid: { left: 175, right: 100, top: 10, bottom: 26 },
+          tooltip: Object.assign({}, COMMON_TOOLTIP, {
+            trigger: 'axis',
+            axisPointer: { type: 'shadow' },
+            formatter: function (ps) {
+              var d = ps[0].data;
+              return '<strong>' + distName(d.distId) + '</strong><br>' +
+                t('table.col_establishments') + ': <strong>' + fmtInt(d.value) + '</strong><br>' +
+                t('table.col_share_pct') + ': ' + fmtPct(d.share);
+            }
+          }),
+          xAxis: {
+            type: 'value',
+            splitLine: { lineStyle: { color: '#1A2430' } },
+            axisLabel: { color: '#94A3B8', fontSize: 12, formatter: function (v) { return fmtInt(v); } }
+          },
+          yAxis: {
+            type: 'category',
+            data: sJ.map(function (r) { return distName(r.district_id); }),
+            axisLine: { lineStyle: { color: '#1F2A36' } },
+            axisLabel: { color: '#CBD5E1', fontSize: 13, width: 162, overflow: 'truncate' }
+          },
+          series: [{
+            type: 'bar',
+            barMaxWidth: 18,
+            data: sJ.map(function (r) {
+              var sel = (state.dist === r.district_id);
+              return {
+                value: r.establishments,
+                distId: r.district_id,
+                share: r.share_pct,
+                itemStyle: {
+                  color: sel ? neonBarGrad('#059669', '#34D399') : neonBarGrad('#0284C7', '#38BDF8'),
+                  borderColor: sel ? '#6EE7B7' : '#7DD3FC',
+                  borderWidth: sel ? 1.4 : 1,
+                  shadowColor: sel ? 'rgba(52, 211, 153, 0.55)' : 'rgba(56, 189, 248, 0.45)',
+                  shadowBlur: sel ? 14 : 10,
+                  borderRadius: [0, 5, 5, 0]
+                }
+              };
+            }),
+            label: {
+              show: true,
+              position: 'right',
+              color: '#E2E8F0',
+              fontSize: 12.5,
+              formatter: function (p) { return fmtInt(p.value) + ' (' + fmtPct(p.data.share) + ')'; }
+            }
+          }]
+        }, true);
+      }
+
+      // K: Capital per Establishment
+      var chartK = getChart('chart-k');
+      if (chartK) {
+        var sK = rows.slice().sort(function (a, b) { return (a.capPerEst || 0) - (b.capPerEst || 0); });
+        chartK.setOption({
+          backgroundColor: 'transparent',
+          aria: { enabled: true, decal: { show: true } },
+          grid: { left: 146, right: 64, top: 10, bottom: 26 },
+          tooltip: Object.assign({}, COMMON_TOOLTIP, {
+            trigger: 'axis',
+            axisPointer: { type: 'shadow' },
+            formatter: function (ps) {
+              var d = ps[0].data;
+              return '<strong>' + distName(d.distId) + '</strong><br>' +
+                t('units.mb_per_est') + ': <strong>' + fmt2(d.value) + '</strong><br>' +
+                t('table.col_capital') + ': ' + fmt2(d.capM) + ' (' + fmtInt(d.est) + ' ' + t('units.establishments') + ')';
+            }
+          }),
+          xAxis: {
+            type: 'value',
+            splitNumber: 3,
+            splitLine: { lineStyle: { color: '#1A2430' } },
+            axisLabel: { color: '#94A3B8', fontSize: 11.5, hideOverlap: true }
+          },
+          yAxis: {
+            type: 'category',
+            data: sK.map(function (r) { return distName(r.district_id); }),
+            axisLine: { lineStyle: { color: '#1F2A36' } },
+            axisLabel: { color: '#CBD5E1', fontSize: 12, width: 136, overflow: 'truncate' }
+          },
+          series: [{
+            type: 'bar',
+            barMaxWidth: 16,
+            data: sK.map(function (r) {
+              var sel = (state.dist === r.district_id);
+              var isAnomaly = (y === 2567 && (r.district_id === 'DIST08' || r.district_id === 'DIST09'));
+              var st = {
+                color: sel ? neonBarGrad('#059669', '#34D399') : neonBarGrad('#0284C7', '#38BDF8'),
+                borderColor: sel ? '#6EE7B7' : '#7DD3FC',
+                borderWidth: sel ? 1.5 : 1,
+                shadowColor: sel ? 'rgba(52, 211, 153, 0.55)' : 'rgba(56, 189, 248, 0.45)',
+                shadowBlur: sel ? 14 : 10,
+                borderRadius: [0, 4, 4, 0]
+              };
+              if (isAnomaly) {
+                st.decal = AMBER_DECAL;
+                st.borderColor = '#FBBF24';
+                st.borderWidth = sel ? 2.2 : 1.8;
+                st.shadowColor = sel ? 'rgba(52, 211, 153, 0.6)' : 'rgba(251, 191, 36, 0.5)';
+              }
+              return { value: r.capPerEst, distId: r.district_id, capM: r.capital_million_baht, est: r.establishments, itemStyle: st };
+            }),
+            label: {
+              show: true,
+              position: 'right',
+              color: '#CBD5E1',
+              fontSize: 11.5,
+              formatter: function (p) { return fmt2(p.value); }
+            }
+          }]
+        }, true);
+      }
+
+      // L: Employees per Establishment
+      var chartL = getChart('chart-l');
+      if (chartL) {
+        var sL = rows.slice().sort(function (a, b) { return (a.empPerEst || 0) - (b.empPerEst || 0); });
+        chartL.setOption({
+          backgroundColor: 'transparent',
+          aria: { enabled: true, decal: { show: true } },
+          grid: { left: 146, right: 58, top: 10, bottom: 26 },
+          tooltip: Object.assign({}, COMMON_TOOLTIP, {
+            trigger: 'axis',
+            axisPointer: { type: 'shadow' },
+            formatter: function (ps) {
+              var d = ps[0].data;
+              return '<strong>' + distName(d.distId) + '</strong><br>' +
+                t('units.persons_per_est') + ': <strong>' + fmt2(d.value) + '</strong><br>' +
+                t('table.col_employees') + ': ' + fmtInt(d.emp) + ' (' + fmtInt(d.est) + ' ' + t('units.establishments') + ')';
+            }
+          }),
+          xAxis: {
+            type: 'value',
+            splitNumber: 3,
+            splitLine: { lineStyle: { color: '#1A2430' } },
+            axisLabel: { color: '#94A3B8', fontSize: 11.5, hideOverlap: true }
+          },
+          yAxis: {
+            type: 'category',
+            data: sL.map(function (r) { return distName(r.district_id); }),
+            axisLine: { lineStyle: { color: '#1F2A36' } },
+            axisLabel: { color: '#CBD5E1', fontSize: 12, width: 136, overflow: 'truncate' }
+          },
+          series: [{
+            type: 'bar',
+            barMaxWidth: 16,
+            data: sL.map(function (r) {
+              var sel = (state.dist === r.district_id);
+              var isAnomaly = (r.employees_unspecified !== null && r.employees_unspecified !== 0);
+              var st = {
+                color: sel ? neonBarGrad('#059669', '#34D399') : neonBarGrad('#0284C7', '#38BDF8'),
+                borderColor: sel ? '#6EE7B7' : '#7DD3FC',
+                borderWidth: sel ? 1.5 : 1,
+                shadowColor: sel ? 'rgba(52, 211, 153, 0.55)' : 'rgba(56, 189, 248, 0.45)',
+                shadowBlur: sel ? 14 : 10,
+                borderRadius: [0, 4, 4, 0]
+              };
+              if (isAnomaly) {
+                st.decal = AMBER_DECAL;
+                st.borderColor = '#FBBF24';
+                st.borderWidth = sel ? 2.2 : 1.8;
+                st.shadowColor = sel ? 'rgba(52, 211, 153, 0.6)' : 'rgba(251, 191, 36, 0.5)';
+              }
+              return { value: r.empPerEst, distId: r.district_id, emp: r.employees_total, est: r.establishments, itemStyle: st };
+            }),
+            label: {
+              show: true,
+              position: 'right',
+              color: '#CBD5E1',
+              fontSize: 11.5,
+              formatter: function (p) { return fmt2(p.value); }
+            }
+          }]
+        }, true);
+      }
+    }
+
+    function getFilteredTableRows() {
+      var q = state.search.trim().toLowerCase();
+      var yrs = eraYears(state.era);
+      var rows;
+
+      if (state.tableTab === 'category') {
+        rows = STORE.allCatRows.filter(function (r) {
+          if (state.tableScope === 'selected') {
+            if (r.year_be !== state.year) return false;
+          } else {
+            if (yrs.indexOf(r.year_be) === -1) return false;
+          }
+          if (state.cat !== 'ALL' && r.category_id !== state.cat) return false;
+          if (q) {
+            var hay = (r.category_id + ' ' + r.category_th + ' ' + r.category_en + ' ' + r.year_be + ' ' + r.year_ad).toLowerCase();
+            if (hay.indexOf(q) === -1) return false;
+          }
+          return true;
+        });
+      } else {
+        rows = STORE.allDistRows.filter(function (r) {
+          if (state.tableScope === 'selected') {
+            if (r.year_be !== state.year) return false;
+          } else {
+            if (yrs.indexOf(r.year_be) === -1) return false;
+          }
+          if (state.dist !== 'ALL' && r.district_id !== state.dist) return false;
+          if (q) {
+            var hay = (r.district_id + ' ' + r.district_th + ' ' + r.district_en + ' ' + r.year_be + ' ' + r.year_ad).toLowerCase();
+            if (hay.indexOf(q) === -1) return false;
+          }
+          return true;
+        });
+      }
+
+      var sk = state.sort.key;
+      var dir = state.sort.dir === 'asc' ? 1 : -1;
+      rows.sort(function (a, b) {
+        var va = a[sk];
+        var vb = b[sk];
+        if (sk === 'name') {
+          va = state.tableTab === 'category' ? catName(a.category_id) : distName(a.district_id);
+          vb = state.tableTab === 'category' ? catName(b.category_id) : distName(b.district_id);
+        } else if (sk === 'note') {
+          va = state.lang === 'en' ? a.note_en : a.note_th;
+          vb = state.lang === 'en' ? b.note_en : b.note_th;
+        }
+        if (va === null || va === undefined) return 1;
+        if (vb === null || vb === undefined) return -1;
+        if (typeof va === 'number' && typeof vb === 'number') return (va - vb) * dir;
+        return String(va).localeCompare(String(vb)) * dir;
+      });
+      return rows;
+    }
+
+    function renderTable() {
+      var cols = state.tableTab === 'category' ? [
+        { key: 'year_be', label: t('table.col_year'), num: false },
+        { key: 'category_id', label: t('table.col_category_id'), num: false },
+        { key: 'name', label: t('table.col_category'), num: false },
+        { key: 'establishments', label: t('table.col_establishments'), num: true },
+        { key: 'yoy_change_masked', label: t('table.col_yoy_change'), num: true },
+        { key: 'yoy_pct_masked', label: t('table.col_yoy_pct'), num: true },
+        { key: 'share_pct', label: t('table.col_share_pct'), num: true },
+        { key: 'definition_era', label: t('table.col_era'), num: false },
+        { key: 'note', label: t('table.col_note'), num: false },
+        { key: 'source_file', label: t('table.col_source'), num: false }
+      ] : [
+        { key: 'year_be', label: t('table.col_year'), num: false },
+        { key: 'district_id', label: t('table.col_district_id'), num: false },
+        { key: 'name', label: t('table.col_district'), num: false },
+        { key: 'establishments', label: t('table.col_establishments'), num: true },
+        { key: 'share_pct', label: t('table.col_share_pct'), num: true },
+        { key: 'capital_million_baht', label: t('table.col_capital'), num: true },
+        { key: 'employees_total', label: t('table.col_employees'), num: true },
+        { key: 'employees_male', label: t('table.col_male'), num: true },
+        { key: 'employees_female', label: t('table.col_female'), num: true },
+        { key: 'definition_era', label: t('table.col_era'), num: false },
+        { key: 'note', label: t('table.col_note'), num: false },
+        { key: 'source_file', label: t('table.col_source'), num: false }
+      ];
+
+      var thead = document.getElementById('table-head');
+      clearEl(thead);
+      var trH = document.createElement('tr');
+      cols.forEach(function (c) {
+        var th = document.createElement('th');
+        if (c.num) th.className = 'num-col';
+        th.textContent = c.label;
+        if (state.sort.key === c.key) {
+          var ind = document.createElement('span');
+          ind.className = 'sort-ind';
+          ind.textContent = state.sort.dir === 'asc' ? '▲' : '▼';
+          th.appendChild(ind);
+        }
+        th.addEventListener('click', function () {
+          if (state.sort.key === c.key) {
+            state.sort.dir = state.sort.dir === 'asc' ? 'desc' : 'asc';
+          } else {
+            state.sort.key = c.key;
+            state.sort.dir = c.num ? 'desc' : 'asc';
+          }
+          renderTable();
+        });
+        trH.appendChild(th);
+      });
+      thead.appendChild(trH);
+
+      var rows = getFilteredTableRows();
+      document.getElementById('m-rows-count').textContent = t('table.rows_count', { n: fmtInt(rows.length) });
+
+      var tbody = document.getElementById('table-body');
+      clearEl(tbody);
+
+      rows.forEach(function (r) {
+        var tr = document.createElement('tr');
+
+        function addCell(text, cls, title) {
+          var td = document.createElement('td');
+          if (cls) td.className = cls;
+          if (title) td.title = title;
+          td.textContent = text;
+          tr.appendChild(td);
+        }
+
+        function addNumCell(rawVal, text, cls, title) {
+          var td = document.createElement('td');
+          td.className = 'num-col';
+          if (title) td.title = title;
+          td.appendChild(makeNumSpan(rawVal, text, cls || ''));
+          tr.appendChild(td);
+        }
+
+        addCell(yearLabel(r.year_be));
+
+        if (state.tableTab === 'category') {
+          addCell(r.category_id);
+          addCell(catName(r.category_id));
+          addNumCell(r.establishments, fmtInt(r.establishments));
+
+          if (!STORE.comparable[r.year_be] && r.year_be === 2562) {
+            addNumCell(null, '—', 'delta-zero', t('kpi.not_comparable'));
+            addNumCell(null, '—', 'delta-zero', t('kpi.not_comparable'));
+          } else {
+            var dCls = r.yoy_change_masked > 0 ? 'delta-pos' : (r.yoy_change_masked < 0 ? 'delta-neg' : 'delta-zero');
+            addNumCell(r.yoy_change_masked, r.yoy_change_masked === null ? '—' : fmtDeltaArrow(r.yoy_change_masked), dCls);
+            var pCls = r.yoy_pct_masked > 0 ? 'delta-pos' : (r.yoy_pct_masked < 0 ? 'delta-neg' : 'delta-zero');
+            addNumCell(r.yoy_pct_masked, r.yoy_pct_masked === null ? 'N/A' : fmtPctArrow(r.yoy_pct_masked), pCls,
+              r.yoy_pct_masked === null ? t('units.not_applicable') : '');
+          }
+          addNumCell(r.share_pct, fmtPct(r.share_pct));
+        } else {
+          addCell(r.district_id);
+          addCell(distName(r.district_id));
+          addNumCell(r.establishments, fmtInt(r.establishments));
+          addNumCell(r.share_pct, fmtPct(r.share_pct));
+          addNumCell(r.capital_million_baht, fmt2(r.capital_million_baht));
+          addNumCell(r.employees_total, fmtInt(r.employees_total));
+          addNumCell(r.employees_male, r.employees_male === null ? '—' : fmtInt(r.employees_male));
+          addNumCell(r.employees_female, r.employees_female === null ? '—' : fmtInt(r.employees_female));
+        }
+
+        addCell(t('era.' + r.definition_era));
+        addCell(state.lang === 'en' ? r.note_en : r.note_th, 'note-cell');
+        addCell(r.source_file, 'source-cell');
+        tbody.appendChild(tr);
+      });
+    }
+
+    function renderCaveats() {
+      var list = document.getElementById('caveats-list');
+      clearEl(list);
+      CAVEAT_LIST_SPECS.forEach(function (item) {
+        var li = document.createElement('li');
+        li.textContent = t(item.key);
+        list.appendChild(li);
+      });
+    }
+
+    function renderAll() {
+      document.documentElement.lang = state.lang;
+      applyStaticI18n();
+      populateFilterSelects();
+      renderKPIs();
+      renderChartD();
+      renderChartF();
+      renderChartG();
+      renderChartH();
+      renderChartI();
+      renderDistrictBars();
+      renderTable();
+      renderCaveats();
+    }
+
+    function collectNumericValues() {
+      var nodes = document.querySelectorAll('[data-num]');
+      var arr = [];
+      for (var i = 0; i < nodes.length; i++) {
+        arr.push(nodes[i].getAttribute('data-num'));
+      }
+      arr.sort();
+      return arr;
+    }
+
+    var toastTimer = null;
+    function switchLanguage(newLang) {
+      if (newLang === state.lang) return;
+      var before = collectNumericValues();
+      state.lang = newLang;
+      try { localStorage.setItem('kalasin_dash_lang', newLang); } catch (e) {}
+      renderAll();
+      var after = collectNumericValues();
+
+      var ok = (before.length === after.length);
+      if (ok) {
+        for (var i = 0; i < before.length; i++) {
+          if (before[i] !== after[i]) { ok = false; break; }
+        }
+      }
+      if (ok) {
+        console.info('[numeric-check] OK', after.length);
+        var toast = document.getElementById('numeric-check-toast');
+        toast.style.display = 'inline-block';
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { toast.style.display = 'none'; }, 3000);
+      } else {
+        console.error('[numeric-check] MISMATCH', { before: before, after: after });
+      }
+    }
+
+    function csvEscape(v) {
+      var s = (v === null || v === undefined) ? '' : String(v);
+      return '"' + s.replace(/"/g, '""') + '"';
+    }
+
+    function exportFilteredCSV() {
+      var headers = state.tableTab === 'category' ? STORE.catHeaders : STORE.distHeaders;
+      var rows = getFilteredTableRows();
+      var lines = [headers.map(csvEscape).join(',')];
+      rows.forEach(function (r) {
+        var raw = r.__raw;
+        lines.push(headers.map(function (h) { return csvEscape(raw[h]); }).join(','));
+      });
+      var csvText = '\uFEFF' + lines.join('\r\n');
+      var blob = new Blob([csvText], { type: 'text/csv;charset=utf-8;' });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      var yrPart = state.tableScope === 'selected' ? String(state.year) : 'all';
+      a.href = url;
+      a.download = 'kalasin_' + state.tableTab + '_' + yrPart + '.csv';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    }
+
+    // Event bindings
+    document.getElementById('lang-toggle').addEventListener('click', function (e) {
+      var btn = e.target.closest('button[data-lang]');
+      if (btn) switchLanguage(btn.getAttribute('data-lang'));
+    });
+
+    document.getElementById('era-toggle').addEventListener('click', function (e) {
+      var btn = e.target.closest('button[data-era]');
+      if (!btn) return;
+      state.era = btn.getAttribute('data-era');
+      var yrs = eraYears(state.era);
+      state.year = yrs[yrs.length - 1];
+      renderAll();
+    });
+
+    document.getElementById('filter-year').addEventListener('change', function (e) {
+      state.year = Number(e.target.value);
+      renderAll();
+    });
+
+    document.getElementById('filter-cat').addEventListener('change', function (e) {
+      state.cat = e.target.value;
+      renderAll();
+    });
+
+    document.getElementById('filter-dist').addEventListener('change', function (e) {
+      state.dist = e.target.value;
+      if (state.dist !== 'ALL') {
+        state.tableTab = 'district';
+      }
+      renderAll();
+    });
+
+    document.getElementById('btn-reset').addEventListener('click', function () {
+      state.era = 'all';
+      state.year = 2568;
+      state.cat = 'ALL';
+      state.dist = 'ALL';
+      state.tableTab = 'category';
+      state.search = '';
+      document.getElementById('table-search').value = '';
+      renderAll();
+    });
+
+    document.getElementById('table-tab-toggle').addEventListener('click', function (e) {
+      var btn = e.target.closest('button[data-tab]');
+      if (!btn) return;
+      state.tableTab = btn.getAttribute('data-tab');
+      state.sort = { key: 'establishments', dir: 'desc' };
+      applyStaticI18n();
+      renderTable();
+    });
+
+    document.getElementById('table-scope-toggle').addEventListener('click', function (e) {
+      var btn = e.target.closest('button[data-scope]');
+      if (!btn) return;
+      state.tableScope = btn.getAttribute('data-scope');
+      applyStaticI18n();
+      renderTable();
+    });
+
+    document.getElementById('table-search').addEventListener('input', function (e) {
+      state.search = e.target.value;
+      renderTable();
+    });
+
+    document.getElementById('btn-export').addEventListener('click', exportFilteredCSV);
+
+    window.addEventListener('resize', function () {
+      Object.keys(charts).forEach(function (k) {
+        if (charts[k]) charts[k].resize();
+      });
+    });
+
+    // Initial render
+    renderAll();
+  })();
+  </script>
+</body>
+</html>
